@@ -1,0 +1,626 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<!-- Website Downloader 3.0: este arquivo é o retrato estático do site (DOM renderizado). Aberto via servidor
+     local (serve.py, ver Como rodar.md), o bootstrap abaixo carrega o site vivo; via file://, mostra este retrato. -->
+<meta name="referrer" content="no-referrer">
+<script data-wd3>window.__WD3__ = {"entryUrl": "https://psianapaulacarvalho.online/", "replayHost": "psianapaulacarvalho.online.localhost", "entryPath": "/", "captureId": "psianapaulacarvalho.online-0ae0afc7", "capturedAt": "2026-12-03T02:08:58+00:00", "snapshot": true, "fileFonts": "site/_runtime/file-fonts.css"};</script>
+<script data-wd3>/* Website Downloader 3.0 — bootstrap do index.html.
+ * file://  → fica no retrato estático (e carrega as fontes embutidas, que o Chrome bloqueia em file://).
+ * http(s)  → para de carregar o retrato, registra o Service Worker de replay e abre o site vivo.
+ */
+(function () {
+  var cfg = window.__WD3__ || {};
+  var root = document.documentElement;
+  if (location.protocol === 'file:') {
+    root.setAttribute('data-wd3', 'file');
+    if (cfg.fileFonts) {
+      var link = document.createElement('link');
+      link.rel = 'stylesheet';
+      link.href = cfg.fileFonts;
+      (document.head || root).appendChild(link);
+    }
+    return;
+  }
+  root.setAttribute('data-wd3', 'loading');
+  if (cfg.snapshot) {
+    try { window.stop(); } catch (e) { /* o retrato não precisa carregar: o site vivo vem do SW */ }
+  }
+
+  function fail(msg) {
+    root.setAttribute('data-wd3', 'error');
+    var el = document.getElementById('wd3-error');
+    if (!el) {
+      var body = document.body || root.appendChild(document.createElement('body'));
+      body.innerHTML = '<p style="font:15px system-ui,sans-serif;padding:24px;color:#e8e8e8;background:#050505;margin:0">' +
+        'Não foi possível iniciar o replay: <span id="wd3-error"></span></p>';
+      el = document.getElementById('wd3-error');
+    }
+    el.textContent = msg;
+  }
+  if (!('serviceWorker' in navigator)) return fail('este navegador não suporta Service Workers.');
+
+  function go() { location.replace(cfg.entryPath); }
+  function start() {
+    navigator.serviceWorker.register('/site/_wd3/sw.js', { scope: '/' })
+      .then(function () { return navigator.serviceWorker.ready; })
+      .then(function () {
+        if (navigator.serviceWorker.controller) return go();
+        navigator.serviceWorker.addEventListener('controllerchange', go);
+      })
+      .catch(function (err) { fail(String(err && err.message || err)); });
+  }
+  // Aberto em localhost puro: tenta <domínio>.localhost (mesmo servidor), para sites que checam location.hostname.
+  var plain = location.hostname === 'localhost' || location.hostname === '127.0.0.1';
+  if (!plain || !cfg.replayHost || cfg.replayHost === 'localhost') return start();
+  var target = location.protocol + '//' + cfg.replayHost + (location.port ? ':' + location.port : '');
+  var decided = false;
+  function decide(fn) { if (!decided) { decided = true; fn(); } }
+  setTimeout(function () { decide(start); }, 1500);
+  fetch(target + '/site/_wd3/site-index.json', { mode: 'no-cors', cache: 'no-store' })
+    .then(function () { decide(function () { location.replace(target + cfg.entryPath); }); })
+    .catch(function () { decide(start); });
+})();
+</script>
+<style data-wd3>
+  [data-wd3-banner] { display: none; }
+  html[data-wd3="file"] [data-wd3-banner] { display: flex; }
+  html[data-wd3-unlock], html[data-wd3-unlock] body { overflow-y: auto !important; }
+</style>
+
+	<meta charset="UTF-8">
+		<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+
+	<!-- This site is optimized with the Yoast SEO plugin v27.2 - https://yoast.com/product/yoast-seo-wordpress/ -->
+	<title>Ana Paula Carvalho | Psicóloga Clínica – Atendimento Humanizado</title>
+	<meta name="description" content="Psicoterapia com escuta acolhedora para ansiedade, sofrimento emocional e autoconhecimento. Atendimento presencial e online.">
+	<link rel="canonical" href="site/psianapaulacarvalho.online/index.html">
+	<meta property="og:locale" content="pt_BR">
+	<meta property="og:type" content="website">
+	<meta property="og:title" content="Ana Paula Carvalho | Psicóloga Clínica – Atendimento Humanizado">
+	<meta property="og:description" content="Psicoterapia com escuta acolhedora para ansiedade, sofrimento emocional e autoconhecimento. Atendimento presencial e online.">
+	<meta property="og:url" content="https://psianapaulacarvalho.online/">
+	<meta property="og:site_name" content="Ana Paula Carvalho | Psicóloga Clínica">
+	<meta property="article:modified_time" content="2026-01-15T20:21:57+00:00">
+	<meta property="og:image" content="https://psianapaulacarvalho.online/wp-content/uploads/2026/01/foto-sobre-mim.png">
+	<meta property="og:image:width" content="707">
+	<meta property="og:image:height" content="707">
+	<meta property="og:image:type" content="image/png">
+	<meta name="twitter:card" content="summary_large_image">
+	
+	<!-- / Yoast SEO plugin. -->
+
+
+
+<link rel="alternate" type="application/rss+xml" title="Feed para Ana Paula Carvalho | Psicóloga Clínica »" href="https://psianapaulacarvalho.online/feed/">
+<link rel="alternate" type="application/rss+xml" title="Feed de comentários para Ana Paula Carvalho | Psicóloga Clínica »" href="https://psianapaulacarvalho.online/comments/feed/">
+<link rel="alternate" title="oEmbed (JSON)" type="application/json+oembed" href="https://psianapaulacarvalho.online/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fpsianapaulacarvalho.online%2F">
+<link rel="alternate" title="oEmbed (XML)" type="text/xml+oembed" href="https://psianapaulacarvalho.online/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fpsianapaulacarvalho.online%2F&amp;format=xml">
+<link rel="stylesheet" href="site/_runtime/style-0.css" data-wd3-runtime-style="">
+<link rel="stylesheet" id="astra-theme-css-css" href="site/psianapaulacarvalho.online/wp-content/themes/astra/assets/css/minified/main.min__qae562b6e.css" media="all">
+<link rel="stylesheet" href="site/_runtime/style-1.css" data-wd3-runtime-style="">
+<link rel="stylesheet" id="pafe-9-css" href="site/psianapaulacarvalho.online/wp-content/uploads/premium-addons-elementor/pafe-9__q64f7e1e9.css" media="all">
+<link rel="stylesheet" href="site/_runtime/style-2.css" data-wd3-runtime-style="">
+<link rel="stylesheet" href="site/_runtime/style-3.css" data-wd3-runtime-style="">
+<link rel="stylesheet" href="site/_runtime/style-4.css" data-wd3-runtime-style="">
+<link rel="stylesheet" id="elementor-frontend-css" href="site/psianapaulacarvalho.online/wp-content/uploads/elementor/css/custom-frontend.min__qe0c60b16.css" media="all">
+<link rel="stylesheet" id="elementor-post-6-css" href="site/psianapaulacarvalho.online/wp-content/uploads/elementor/css/post-6__qe0c60b16.css" media="all">
+<link rel="stylesheet" id="widget-image-css" href="site/psianapaulacarvalho.online/wp-content/plugins/elementor/assets/css/widget-image.min__q8fdeb9b1.css" media="all">
+<link rel="stylesheet" id="pa-glass-css" href="site/psianapaulacarvalho.online/wp-content/plugins/premium-addons-for-elementor/assets/frontend/min-css/liquid-glass.min__qa7d1ad0c.css" media="all">
+<link rel="stylesheet" id="dashicons-css" href="site/psianapaulacarvalho.online/wp-includes/css/dashicons.min__qd1fe3dbf.css" media="all">
+<link rel="stylesheet" id="font-awesome-5-all-css" href="site/psianapaulacarvalho.online/wp-content/plugins/elementor/assets/lib/font-awesome/css/all.min__qa7d1ad0c.css" media="all">
+<link rel="stylesheet" id="widget-heading-css" href="site/psianapaulacarvalho.online/wp-content/plugins/elementor/assets/css/widget-heading.min__q8fdeb9b1.css" media="all">
+<link rel="stylesheet" id="e-animation-grow-css" href="site/psianapaulacarvalho.online/wp-content/plugins/elementor/assets/lib/animations/styles/e-animation-grow.min__q8fdeb9b1.css" media="all">
+<link rel="stylesheet" id="e-shapes-css" href="site/psianapaulacarvalho.online/wp-content/plugins/elementor/assets/css/conditionals/shapes.min__q8fdeb9b1.css" media="all">
+<link rel="stylesheet" id="widget-divider-css" href="site/psianapaulacarvalho.online/wp-content/plugins/elementor/assets/css/widget-divider.min__q8fdeb9b1.css" media="all">
+<link rel="stylesheet" id="widget-posts-css" href="site/psianapaulacarvalho.online/wp-content/plugins/elementor-pro/assets/css/widget-posts.min__q0f103177.css" media="all">
+<link rel="stylesheet" id="widget-toggle-css" href="site/psianapaulacarvalho.online/wp-content/uploads/elementor/css/custom-widget-toggle.min__qe0c60b16.css" media="all">
+<link rel="stylesheet" id="elementor-post-9-css" href="site/psianapaulacarvalho.online/wp-content/uploads/elementor/css/post-9__qe0c60b16.css" media="all">
+<link rel="stylesheet" id="upk-site-css" href="site/psianapaulacarvalho.online/wp-content/plugins/ultimate-post-kit/assets/css/upk-site__qcaabc8d3.css" media="all">
+<link rel="stylesheet" id="elementor-gf-roboto-css" href="site/fonts.googleapis.com/css__q0bbec2ac.css" media="all">
+<link rel="stylesheet" id="elementor-gf-robotoslab-css" href="site/fonts.googleapis.com/css__q766b4b10.css" media="all">
+<link rel="stylesheet" id="elementor-gf-montserrat-css" href="site/fonts.googleapis.com/css__q0a920d3f.css" media="all">
+<link rel="stylesheet" id="elementor-gf-outfit-css" href="site/fonts.googleapis.com/css__q9def964a.css" media="all">
+
+
+
+
+<link rel="https://api.w.org/" href="https://psianapaulacarvalho.online/wp-json/"><link rel="alternate" title="JSON" type="application/json" href="https://psianapaulacarvalho.online/wp-json/wp/v2/pages/9"><link rel="EditURI" type="application/rsd+xml" title="RSD" href="https://psianapaulacarvalho.online/xmlrpc.php?rsd">
+<meta name="generator" content="WordPress 7.1.5">
+<link rel="shortlink" href="site/psianapaulacarvalho.online/index.html">
+<meta name="generator" content="Site Kit by Google 1.170.0"><meta name="generator" content="Elementor 3.35.8; features: e_font_icon_svg, additional_custom_breakpoints; settings: css_print_method-external, google_font-enabled, font_display-swap">
+			<link rel="stylesheet" href="site/_runtime/style-5.css" data-wd3-runtime-style="">
+			<link rel="icon" href="site/psianapaulacarvalho.online/wp-content/uploads/2026/01/cropped-logo-topo-nova-ana-paula-Copia-e1768508808615-32x32.png" sizes="32x32">
+<link rel="icon" href="site/psianapaulacarvalho.online/wp-content/uploads/2026/01/cropped-logo-topo-nova-ana-paula-Copia-e1768508808615-192x192.png" sizes="192x192">
+<link rel="apple-touch-icon" href="site/psianapaulacarvalho.online/wp-content/uploads/2026/01/cropped-logo-topo-nova-ana-paula-Copia-e1768508808615-180x180.png">
+<meta name="msapplication-TileImage" content="https://psianapaulacarvalho.online/wp-content/uploads/2026/01/cropped-logo-topo-nova-ana-paula-Copia-e1768508808615-270x270.png">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover"></head>
+<body class="home wp-singular page-template page-template-elementor_canvas page page-id-9 wp-embed-responsive wp-theme-astra ast-desktop ast-page-builder-template ast-no-sidebar astra-4.12.0 ast-single-post ast-inherit-site-logo-transparent ast-hfb-header elementor-page-205 ast-normal-title-enabled elementor-default elementor-template-canvas elementor-kit-6 elementor-page elementor-page-9 e--ua-blink e--ua-chrome e--ua-mac e--ua-webkit" data-elementor-device-mode="desktop" style="">
+			<div data-elementor-type="wp-page" data-elementor-id="9" class="elementor elementor-9" data-elementor-post-type="page">
+				<div class="elementor-element elementor-element-53729ab e-flex e-con-boxed e-con e-parent e-lazyloaded" data-id="53729ab" data-element_type="container" data-e-type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+					<div class="e-con-inner">
+		<div class="elementor-element elementor-element-182478e e-con-full e-flex e-con e-child" data-id="182478e" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-344178f elementor-widget elementor-widget-image" data-id="344178f" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
+																<a href="https://psianapaulacarvalho.online/">
+							<img decoding="async" width="289" height="134" src="site/psianapaulacarvalho.online/wp-content/uploads/2026/01/logo-topo-nova-ana-paula.png" class="attachment-full size-full wp-image-173" alt="">								</a>
+															</div>
+				</div>
+		<div class="elementor-element elementor-element-1484727 e-con-full e-flex e-con e-child" data-id="1484727" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-868ab20 premium-ham-slide elementor-widget-tablet__width-initial elementor-widget-mobile__width-initial premium-nav-hor premium-slide-auto premium-nav-none elementor-widget elementor-widget-premium-nav-menu premium-ver-hamburger-menu" data-id="868ab20" data-element_type="widget" data-e-type="widget" data-settings="{&quot;submenu_icon&quot;:{&quot;value&quot;:&quot;fas fa-angle-down&quot;,&quot;library&quot;:&quot;fa-solid&quot;},&quot;submenu_item_icon&quot;:{&quot;value&quot;:&quot;&quot;,&quot;library&quot;:&quot;&quot;}}" data-widget_type="premium-nav-menu.default">
+				<div class="elementor-widget-container">
+							<div data-settings="{&quot;breakpoint&quot;:1024,&quot;mobileLayout&quot;:&quot;slide&quot;,&quot;mainLayout&quot;:&quot;hor&quot;,&quot;stretchDropdown&quot;:false,&quot;hoverEffect&quot;:&quot;&quot;,&quot;submenuEvent&quot;:&quot;hover&quot;,&quot;submenuTrigger&quot;:&quot;item&quot;,&quot;closeAfterClick&quot;:false,&quot;renderMobileMenu&quot;:true}" class="premium-nav-widget-container premium-nav-pointer-none" style="visibility: inherit; opacity: inherit;">
+			<div class="premium-ver-inner-container">
+									<div class="premium-hamburger-toggle premium-mobile-menu-icon" role="button" aria-label="Toggle Menu">
+						<span class="premium-toggle-text">
+							<i aria-hidden="true" class="fas fa-bars"></i>						</span>
+						<span class="premium-toggle-close">
+							<i aria-hidden="true" class="fas fa-times"></i>						</span>
+					</div>
+											<div class="premium-nav-menu-container">
+							<ul id="menu-menu-principal-01" class="premium-nav-menu premium-main-nav-menu"><li id="premium-nav-menu-item-14" class="menu-item menu-item-type-custom menu-item-object-custom premium-nav-menu-item premium-item-anchor"><a href="#terapia" class="menu-link premium-menu-link premium-menu-link-parent premium-lq__none">Por que terapia?</a></li>
+<li id="premium-nav-menu-item-15" class="menu-item menu-item-type-custom menu-item-object-custom premium-nav-menu-item premium-item-anchor"><a href="#comopossoajudar" class="menu-link premium-menu-link premium-menu-link-parent premium-lq__none">Como posso ajudar</a></li>
+<li id="premium-nav-menu-item-16" class="menu-item menu-item-type-custom menu-item-object-custom premium-nav-menu-item premium-item-anchor"><a href="#sobremim" class="menu-link premium-menu-link premium-menu-link-parent premium-lq__none">Sobre mim</a></li>
+<li id="premium-nav-menu-item-17" class="menu-item menu-item-type-custom menu-item-object-custom premium-nav-menu-item premium-item-anchor"><a href="#faq" class="menu-link premium-menu-link premium-menu-link-parent premium-lq__none">FAQ</a></li>
+</ul>						</div>
+											<div class="premium-nav-slide-overlay"></div>
+					<div class="premium-mobile-menu-outer-container">
+						<div class="premium-mobile-menu-close" role="button" aria-label="Close Menu">
+							<i aria-hidden="true" class="fas fa-times"></i>							<span class="premium-toggle-close"></span>
+						</div>
+												<div class="premium-mobile-menu-container">
+															<ul id="menu-menu-principal-01-1" class="premium-mobile-menu premium-main-mobile-menu premium-main-nav-menu"><li id="premium-nav-menu-item-141" class="menu-item menu-item-type-custom menu-item-object-custom premium-nav-menu-item premium-item-anchor"><a href="#terapia" class="menu-link premium-menu-link premium-menu-link-parent premium-lq__none">Por que terapia?</a></li>
+<li id="premium-nav-menu-item-152" class="menu-item menu-item-type-custom menu-item-object-custom premium-nav-menu-item premium-item-anchor"><a href="#comopossoajudar" class="menu-link premium-menu-link premium-menu-link-parent premium-lq__none">Como posso ajudar</a></li>
+<li id="premium-nav-menu-item-163" class="menu-item menu-item-type-custom menu-item-object-custom premium-nav-menu-item premium-item-anchor"><a href="#sobremim" class="menu-link premium-menu-link premium-menu-link-parent premium-lq__none">Sobre mim</a></li>
+<li id="premium-nav-menu-item-174" class="menu-item menu-item-type-custom menu-item-object-custom premium-nav-menu-item premium-item-anchor"><a href="#faq" class="menu-link premium-menu-link premium-menu-link-parent premium-lq__none">FAQ</a></li>
+</ul>														</div>
+						</div>				</div>
+			</div>
+							</div>
+				</div>
+				</div>
+		<div class="elementor-element elementor-element-5c1ee13 e-con-full e-flex e-con e-child" data-id="5c1ee13" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-461c7f9 elementor-widget elementor-widget-heading" data-id="461c7f9" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<h2 class="elementor-heading-title elementor-size-default">CRP: 10/09594</h2>				</div>
+				</div>
+					</div>
+				</div>
+		<div class="elementor-element elementor-element-1d49123 e-con-full e-flex e-con e-parent e-lazyloaded" data-id="1d49123" data-element_type="container" data-e-type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+		<div class="elementor-element elementor-element-a493aff e-con-full e-flex e-con e-child" data-id="a493aff" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-ea04ee9 elementor-widget__width-initial elementor-widget-widescreen__width-initial elementor-widget elementor-widget-heading" data-id="ea04ee9" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<h2 class="elementor-heading-title elementor-size-default">"Perder-se também é caminho" <br>(Clarice Lispector)</h2>				</div>
+				<div class="elementor-element elementor-element-1bf25a3 elementor-widget__width-initial elementor-widget elementor-widget-text-editor" data-id="1bf25a3" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+									<p>Sentir-se perdida (o) em algum momento da vida, é absolutamente humano! Mas olhar para si e reconhecer a necessidade de se reorganizar diante do caos que é sentir e pensar, é extraordinário!</p>								</div>
+				<div class="elementor-element elementor-element-f4cda10 elementor-widget elementor-widget-image" data-id="f4cda10" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
+																<a href="https://wa.me/559187126315?text=Ol%C3%A1!%20Vim%20do%20site%20e%20gostaria%20de%20agendar%20uma%20sess%C3%A3o%20e%20tirar%20umas%20d%C3%BAvidas%20com%20a%20Psic%C3%B3loga%20Ana%20Paula.">
+							<img decoding="async" width="360" height="85" src="site/psianapaulacarvalho.online/wp-content/uploads/2026/01/botao-1.png" class="elementor-animation-grow attachment-full size-full wp-image-50" alt="" srcset="site/psianapaulacarvalho.online/wp-content/uploads/2026/01/botao-1.png 360w, https://psianapaulacarvalho.online/wp-content/uploads/2026/01/botao-1-300x71.png 300w" sizes="(max-width: 360px) 100vw, 360px">								</a>
+															</div>
+				</div>
+		<div class="elementor-element elementor-element-0ed4d92 e-con-full e-flex e-con e-child" data-id="0ed4d92" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-050b63f elementor-widget elementor-widget-image" data-id="050b63f" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
+															<img fetchpriority="high" decoding="async" width="725" height="849" src="site/psianapaulacarvalho.online/wp-content/uploads/2026/01/foto-topo-1.png" class="attachment-full size-full wp-image-57" alt="" srcset="site/psianapaulacarvalho.online/wp-content/uploads/2026/01/foto-topo-1.png 725w, https://psianapaulacarvalho.online/wp-content/uploads/2026/01/foto-topo-1-256x300.png 256w" sizes="(max-width: 725px) 100vw, 725px">															</div>
+				</div>
+				</div>
+		<div class="elementor-element elementor-element-0b5a3df e-flex e-con-boxed e-con e-parent e-lazyloaded" data-id="0b5a3df" data-element_type="container" data-e-type="container" id="terapia" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+					<div class="e-con-inner">
+		<div class="elementor-element elementor-element-0a188be e-con-full elementor-hidden-mobile e-flex e-con e-child" data-id="0a188be" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-dd4427b elementor-widget elementor-widget-image" data-id="dd4427b" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
+															<img loading="lazy" decoding="async" width="883" height="860" src="site/psianapaulacarvalho.online/wp-content/uploads/2026/01/img-sintomas-com-icones.png" class="attachment-large size-large wp-image-59" alt="" srcset="site/psianapaulacarvalho.online/wp-content/uploads/2026/01/img-sintomas-com-icones.png 883w, https://psianapaulacarvalho.online/wp-content/uploads/2026/01/img-sintomas-com-icones-300x292.png 300w, https://psianapaulacarvalho.online/wp-content/uploads/2026/01/img-sintomas-com-icones-768x748.png 768w" sizes="(max-width: 883px) 100vw, 883px">															</div>
+				</div>
+		<div class="elementor-element elementor-element-9b868a9 e-con-full elementor-hidden-widescreen elementor-hidden-desktop elementor-hidden-laptop elementor-hidden-tablet e-flex e-con e-child" data-id="9b868a9" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-36a59ae elementor-widget-mobile__width-inherit elementor-widget elementor-widget-image" data-id="36a59ae" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
+															<img loading="lazy" decoding="async" width="92" height="92" src="site/psianapaulacarvalho.online/wp-content/uploads/2026/01/Layer-3.png" class="attachment-large size-large wp-image-60" alt="">															</div>
+				<div class="elementor-element elementor-element-e1df4bd elementor-widget elementor-widget-heading" data-id="e1df4bd" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<h2 class="elementor-heading-title elementor-size-default">Dificuldades em identificar e expressar emoções e sentimentos</h2>				</div>
+				<div class="elementor-element elementor-element-3706953 elementor-widget-mobile__width-inherit elementor-widget elementor-widget-image" data-id="3706953" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
+															<img loading="lazy" decoding="async" width="55" height="73" src="site/psianapaulacarvalho.online/wp-content/uploads/2026/01/4897896.png" class="attachment-full size-full wp-image-49" alt="">															</div>
+				<div class="elementor-element elementor-element-d16ec90 elementor-widget elementor-widget-heading" data-id="d16ec90" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<h2 class="elementor-heading-title elementor-size-default">Cansaço mental, embotamento afetivo, culpabilização</h2>				</div>
+				<div class="elementor-element elementor-element-650698c elementor-widget-mobile__width-inherit elementor-widget elementor-widget-image" data-id="650698c" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
+															<img loading="lazy" decoding="async" width="57" height="77" src="site/psianapaulacarvalho.online/wp-content/uploads/2026/01/Layer-5.png" class="attachment-large size-large wp-image-62" alt="">															</div>
+				<div class="elementor-element elementor-element-1bb79ea elementor-widget elementor-widget-heading" data-id="1bb79ea" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<h2 class="elementor-heading-title elementor-size-default">Crises de ansiedade, depressão e dificuldade para regular autoimagem</h2>				</div>
+				<div class="elementor-element elementor-element-2e8f4af elementor-widget-mobile__width-inherit elementor-widget elementor-widget-image" data-id="2e8f4af" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
+															<img loading="lazy" decoding="async" width="74" height="65" src="site/psianapaulacarvalho.online/wp-content/uploads/2026/01/coracao-partido.png" class="attachment-large size-large wp-image-54" alt="">															</div>
+				<div class="elementor-element elementor-element-8cc6a39 elementor-widget elementor-widget-heading" data-id="8cc6a39" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<h2 class="elementor-heading-title elementor-size-default">Conflitos nas relações interpessoais, dificuldades de interação</h2>				</div>
+				<div class="elementor-element elementor-element-144798b elementor-widget-mobile__width-inherit elementor-widget elementor-widget-image" data-id="144798b" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
+															<img loading="lazy" decoding="async" width="56" height="56" src="site/psianapaulacarvalho.online/wp-content/uploads/2026/01/Layer-4.png" class="attachment-large size-large wp-image-61" alt="">															</div>
+				<div class="elementor-element elementor-element-6d6a5e4 elementor-widget elementor-widget-heading" data-id="6d6a5e4" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<h2 class="elementor-heading-title elementor-size-default">Dificuldades de regulação emocional</h2>				</div>
+				<div class="elementor-element elementor-element-72abb49 elementor-widget-mobile__width-inherit elementor-widget elementor-widget-image" data-id="72abb49" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
+															<img loading="lazy" decoding="async" width="73" height="73" src="site/psianapaulacarvalho.online/wp-content/uploads/2026/01/1013370.png" class="attachment-full size-full wp-image-47" alt="">															</div>
+				<div class="elementor-element elementor-element-d698cea elementor-widget elementor-widget-heading" data-id="d698cea" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<h2 class="elementor-heading-title elementor-size-default">Ausência de estratégias para mudanças, apatia</h2>				</div>
+				<div class="elementor-element elementor-element-4922ec5 elementor-widget elementor-widget-image" data-id="4922ec5" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
+															<img loading="lazy" decoding="async" width="603" height="500" src="site/psianapaulacarvalho.online/wp-content/uploads/2026/01/Ana-paula.png" class="attachment-large size-large wp-image-83" alt="" srcset="site/psianapaulacarvalho.online/wp-content/uploads/2026/01/Ana-paula.png 603w, https://psianapaulacarvalho.online/wp-content/uploads/2026/01/Ana-paula-300x249.png 300w" sizes="(max-width: 603px) 100vw, 603px">															</div>
+				</div>
+		<div class="elementor-element elementor-element-1224d65 e-con-full e-flex e-con e-child" data-id="1224d65" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-bb53cfc elementor-widget__width-initial elementor-widget elementor-widget-heading" data-id="bb53cfc" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<h2 class="elementor-heading-title elementor-size-default">Se você percebe alguns desses sinais, é hora de buscar ajuda.</h2>				</div>
+				<div class="elementor-element elementor-element-86e2be5 elementor-widget__width-initial elementor-widget elementor-widget-text-editor" data-id="86e2be5" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+									<p>Esses sinais mentais, físicos e emocionais podem impactar várias áreas da sua vida e relacionamentos diários. Quando enfrentamos desafios que não conseguimos resolver sozinhos, buscar apoio na psicoterapia é essencial para restaurar o equilíbrio e o bem-estar.</p><p>Um psicólogo oferece um ambiente seguro para discutir suas preocupações, ajudando a identificar e trabalhar questões mais profundas e trazendo novas perspectivas transformadoras. A terapia promove autoconhecimento, resiliência e bem-estar, capacitando você a desenvolver habilidades para uma vida mais equilibrada e saudável.</p><p>Não hesite em procurar ajuda para transformar sua vida. <strong>Tudo o que você precisa para começar já está dentro de você.</strong></p>								</div>
+				<div class="elementor-element elementor-element-33ce4a1 elementor-widget elementor-widget-image" data-id="33ce4a1" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
+																<a href="https://wa.me/559187126315?text=Ol%C3%A1!%20Vim%20do%20site%20e%20gostaria%20de%20agendar%20uma%20sess%C3%A3o%20e%20tirar%20umas%20d%C3%BAvidas%20com%20a%20Psic%C3%B3loga%20Ana%20Paula.">
+							<img loading="lazy" decoding="async" width="330" height="79" src="site/psianapaulacarvalho.online/wp-content/uploads/2026/01/botao-2.png" class="attachment-large size-large wp-image-51" alt="" srcset="site/psianapaulacarvalho.online/wp-content/uploads/2026/01/botao-2.png 330w, https://psianapaulacarvalho.online/wp-content/uploads/2026/01/botao-2-300x72.png 300w" sizes="(max-width: 330px) 100vw, 330px">								</a>
+															</div>
+				</div>
+					</div>
+				</div>
+		<div class="elementor-element elementor-element-f9e7bb1 e-flex e-con-boxed e-con e-parent" data-id="f9e7bb1" data-element_type="container" data-e-type="container" id="comopossoajudar" data-settings="{&quot;background_background&quot;:&quot;classic&quot;,&quot;shape_divider_bottom&quot;:&quot;curve&quot;}">
+					<div class="e-con-inner">
+				<div class="elementor-shape elementor-shape-bottom" aria-hidden="true" data-negative="false">
+			<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 100" preserveAspectRatio="none">
+    <path class="elementor-shape-fill" d="M1000,4.3V0H0v4.3C0.9,23.1,126.7,99.2,500,100S1000,22.7,1000,4.3z"></path>
+</svg>		</div>
+		<div class="elementor-element elementor-element-aa4b4e2 e-con-full e-flex e-con e-child" data-id="aa4b4e2" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-affb67f elementor-widget__width-initial elementor-widget elementor-widget-heading" data-id="affb67f" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<h2 class="elementor-heading-title elementor-size-default">Como posso te ajudar:</h2>				</div>
+				</div>
+		<div class="elementor-element elementor-element-fe5999f e-con-full e-flex e-con e-child" data-id="fe5999f" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-7fe9d45 elementor-widget__width-initial elementor-widget elementor-widget-text-editor" data-id="7fe9d45" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+									<p><strong>Psicoterapia:</strong> A psicoterapia pela esquizoanálise caminha pela desconstrução da ideia de uma identidade fixa e estável (causadora de sofrimento psíquico), traçando intervenções que permitam a passagem dos fluxos do desejo e criação de novas formas de ser. O processo encoraja a criatividade e a experimentação de si, facilitando que o paciente/cliente encontre novas formas de expressar-se, de enfrentamento para os desafios da vida e da existência no mundo. Aqui não objetiva uma adequação de comportamentos, mas uma afirmação da vida, com sensibilidade e acolhimento, bem como criar um corpo capaz de dar passagem aos sentimentos de angústia e felicidade, etc. Por fim, permitir e estimular a autonomia como uma postura de aceitação e de desenvolvimento em meio às contradições e dificuldades em que se vive.</p><p>A proposta grupal visa o acolhimento, fortalecimento de vínculos e trocas de experiências. Ideal para quem busca conhecer e iniciar um acompanhamento terapêutico, porém tem medo ou não se sente pronta para a terapia individual.</p>								</div>
+				</div>
+		<div class="elementor-element elementor-element-d1e0dca e-con-full e-flex e-con e-child" data-id="d1e0dca" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-a6fa241 elementor-widget__width-initial elementor-widget elementor-widget-text-editor" data-id="a6fa241" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+									<p><strong>Desenvolver autoimagem: </strong>A psicoterapia é uma auxiliar e mediadora do vínculo terapêutico. Promove a exploração dos pensamentos e sentimentos envolvidos nos sintomas e investiga a simbologia de acordo com a história de vida de cada um.</p><p><strong data-start="1389" data-end="1401">Devires: </strong>Desenvolve o conhecimento das possibilidades de ser a partir de um mapeamento dos desejos, encorajando o paciente a criar caminhos para a transformação. Criar novas linhas de fuga e desenvolver a sua autonomia.</p><p><strong data-start="1621" data-end="1638">Saúde Mental: </strong>Uma ferramenta terapêutica para auxiliar no manejo e no enfrentamento de situações emocionais complexas, traumas e sintomatologia dos diversos transtornos acometem os indivíduos. Também na intervenção e promoção de bem estar psicossocial.</p>								</div>
+				</div>
+		<div class="elementor-element elementor-element-074d28e e-con-full e-flex e-con e-child" data-id="074d28e" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-48b0e3d elementor-widget__width-inherit elementor-widget elementor-widget-image" data-id="48b0e3d" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
+																<a href="https://wa.me/559187126315?text=Ol%C3%A1!%20Vim%20do%20site%20e%20gostaria%20de%20agendar%20uma%20sess%C3%A3o%20e%20tirar%20umas%20d%C3%BAvidas%20com%20a%20Psic%C3%B3loga%20Ana%20Paula.">
+							<img loading="lazy" decoding="async" width="330" height="79" src="site/psianapaulacarvalho.online/wp-content/uploads/2026/01/botao-2.png" class="elementor-animation-grow attachment-full size-full wp-image-51" alt="" srcset="site/psianapaulacarvalho.online/wp-content/uploads/2026/01/botao-2.png 330w, https://psianapaulacarvalho.online/wp-content/uploads/2026/01/botao-2-300x72.png 300w" sizes="(max-width: 330px) 100vw, 330px">								</a>
+															</div>
+				<div class="elementor-element elementor-element-d4b9d33 elementor-widget__width-inherit elementor-absolute elementor-hidden-mobile elementor-widget elementor-widget-image" data-id="d4b9d33" data-element_type="widget" data-e-type="widget" data-settings="{&quot;_position&quot;:&quot;absolute&quot;}" data-widget_type="image.default">
+																<a href="#">
+							<img decoding="async" src="site/psianapaulacarvalho.online/wp-content/uploads/2026/01/Camada-23-copiar-3.png" title="" alt="" class="elementor-animation-grow" loading="lazy">								</a>
+															</div>
+				</div>
+					</div>
+				</div>
+		<div class="elementor-element elementor-element-69e86da e-flex e-con-boxed e-con e-parent" data-id="69e86da" data-element_type="container" data-e-type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;,&quot;shape_divider_bottom&quot;:&quot;curve&quot;}">
+					<div class="e-con-inner">
+				<div class="elementor-shape elementor-shape-bottom" aria-hidden="true" data-negative="false">
+			<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 100" preserveAspectRatio="none">
+    <path class="elementor-shape-fill" d="M1000,4.3V0H0v4.3C0.9,23.1,126.7,99.2,500,100S1000,22.7,1000,4.3z"></path>
+</svg>		</div>
+		<div class="elementor-element elementor-element-ca519d9 e-con-full e-flex e-con e-child" data-id="ca519d9" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-e2e4368 elementor-widget__width-initial elementor-widget elementor-widget-heading" data-id="e2e4368" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<h2 class="elementor-heading-title elementor-size-default">Entenda em detalhes como funciona a Psicoterapia</h2>				</div>
+				<div class="elementor-element elementor-element-3bd6322 elementor-widget__width-initial elementor-widget elementor-widget-text-editor" data-id="3bd6322" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+									<p>O processo terapêutico não tem um tempo ou uma linearidade definidos. Cada pessoa é única, assim como a expressão do comportamento, a frequência dos sintomas e a intensidade do seu sofrimento. Esse processo começa com o reconhecimento de que nesse momento é preciso um olhar profissional e confiar, mesmo não enxergando saídas é o primeiro passo da transformação.</p>								</div>
+				</div>
+		<div class="elementor-element elementor-element-92da789 e-con-full e-flex e-con e-child" data-id="92da789" data-element_type="container" data-e-type="container">
+		<div class="elementor-element elementor-element-a13c481 e-flex e-con-boxed e-con e-child" data-id="a13c481" data-element_type="container" data-e-type="container">
+					<div class="e-con-inner">
+		<div class="elementor-element elementor-element-d22271c e-con-full e-flex e-con e-child" data-id="d22271c" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-19569ad elementor-widget__width-initial elementor-widget elementor-widget-heading" data-id="19569ad" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<h2 class="elementor-heading-title elementor-size-default">1</h2>				</div>
+				<div class="elementor-element elementor-element-431ff51 elementor-widget__width-initial elementor-widget elementor-widget-heading" data-id="431ff51" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<h2 class="elementor-heading-title elementor-size-default">Acolhimento </h2>				</div>
+				</div>
+				<div class="elementor-element elementor-element-f4ea615 elementor-widget__width-initial elementor-widget elementor-widget-text-editor" data-id="f4ea615" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+									<p>O primeiro momento serão encontros para nos conhecermos. Serão realizadas perguntas guiadas, desde as básicas sobre dados pessoais, assim como avaliação do histórico familiar e motivação principal da procura por um serviço em saúde mental neste momento.</p>								</div>
+					</div>
+				</div>
+		<div class="elementor-element elementor-element-25e7b92 e-flex e-con-boxed e-con e-child" data-id="25e7b92" data-element_type="container" data-e-type="container">
+					<div class="e-con-inner">
+		<div class="elementor-element elementor-element-61ceaf6 e-con-full e-flex e-con e-child" data-id="61ceaf6" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-23695ac elementor-widget__width-initial elementor-widget elementor-widget-heading" data-id="23695ac" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<h2 class="elementor-heading-title elementor-size-default">2</h2>				</div>
+				<div class="elementor-element elementor-element-9aca33b elementor-widget__width-initial elementor-widget elementor-widget-heading" data-id="9aca33b" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<h2 class="elementor-heading-title elementor-size-default">Risoma</h2>				</div>
+				</div>
+				<div class="elementor-element elementor-element-89ef186 elementor-widget__width-initial elementor-widget elementor-widget-text-editor" data-id="89ef186" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+									<p>Todo processo é único e vai construindo a própria forma. A partir daqui você vai aprender a guiar o seu seu caminho, dar forma à ele. Teremos momentos de associação, compreensão, reflexão, alívios e angústias. A transformação dependerá de inúmeros fatores, dentre eles, o compromisso, a intensidade do sofrimento e das dificuldades envolvidas.</p>								</div>
+					</div>
+				</div>
+		<div class="elementor-element elementor-element-e6d753e e-flex e-con-boxed e-con e-child" data-id="e6d753e" data-element_type="container" data-e-type="container">
+					<div class="e-con-inner">
+		<div class="elementor-element elementor-element-a941818 e-con-full e-flex e-con e-child" data-id="a941818" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-4754e81 elementor-widget__width-initial elementor-widget elementor-widget-heading" data-id="4754e81" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<h2 class="elementor-heading-title elementor-size-default">3</h2>				</div>
+				<div class="elementor-element elementor-element-4f9b02e elementor-widget__width-initial elementor-widget-tablet__width-initial elementor-widget elementor-widget-heading" data-id="4f9b02e" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<h2 class="elementor-heading-title elementor-size-default">Emancipação</h2>				</div>
+				</div>
+				<div class="elementor-element elementor-element-4bc505f elementor-widget__width-initial elementor-widget elementor-widget-text-editor" data-id="4bc505f" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+									<p>Vamos refletir sobre a constante aceitação e evolução do processo, sempre visando a sua autonomia para viver e decidir sobre você sem intervenções. No momento certo, vamos avaliar a hora de encerrar a caminhada juntos. Com sensibilidade saberemos reconhecer a sua emancipação da psicoterapia.</p>								</div>
+					</div>
+				</div>
+				</div>
+					</div>
+				</div>
+		<div class="elementor-element elementor-element-cb263d4 e-flex e-con-boxed e-con e-parent" data-id="cb263d4" data-element_type="container" data-e-type="container">
+					<div class="e-con-inner">
+		<div class="elementor-element elementor-element-6e0a432 e-con-full e-flex e-con e-child" data-id="6e0a432" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-f116faa elementor-widget elementor-widget-image" data-id="f116faa" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
+															<img loading="lazy" decoding="async" width="147" height="125" src="site/psianapaulacarvalho.online/wp-content/uploads/2026/01/ouco-1.png" class="attachment-full size-full wp-image-65" alt="">															</div>
+				<div class="elementor-element elementor-element-d034649 elementor-widget__width-initial elementor-widget elementor-widget-heading" data-id="d034649" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<h2 class="elementor-heading-title elementor-size-default">Escuta ativa e acolhedora</h2>				</div>
+				</div>
+		<div class="elementor-element elementor-element-3d2da23 e-con-full e-flex e-con e-child" data-id="3d2da23" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-61a4f31 elementor-widget elementor-widget-image" data-id="61a4f31" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
+															<img loading="lazy" decoding="async" width="100" height="133" src="site/psianapaulacarvalho.online/wp-content/uploads/2026/01/silencio-1-1.png" class="attachment-full size-full wp-image-66" alt="">															</div>
+				<div class="elementor-element elementor-element-ae6751e elementor-widget__width-initial elementor-widget elementor-widget-heading" data-id="ae6751e" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<h2 class="elementor-heading-title elementor-size-default">Ambiente seguro pelo sigilo profissional ético</h2>				</div>
+				</div>
+		<div class="elementor-element elementor-element-43260f1 e-con-full e-flex e-con e-child" data-id="43260f1" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-e8091e0 elementor-widget elementor-widget-image" data-id="e8091e0" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
+															<img loading="lazy" decoding="async" width="106" height="152" src="site/psianapaulacarvalho.online/wp-content/uploads/2026/01/Camada-11-1.png" class="attachment-full size-full wp-image-53" alt="">															</div>
+				<div class="elementor-element elementor-element-ff61b4a elementor-widget__width-initial elementor-widget elementor-widget-heading" data-id="ff61b4a" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<h2 class="elementor-heading-title elementor-size-default">Formação e atualização continuada</h2>				</div>
+				</div>
+		<div class="elementor-element elementor-element-d1d35b8 e-con-full e-flex e-con e-child" data-id="d1d35b8" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-f7024bb elementor-widget elementor-widget-image" data-id="f7024bb" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
+															<img loading="lazy" decoding="async" width="117" height="149" src="site/psianapaulacarvalho.online/wp-content/uploads/2026/01/icone-ana-paula.png" class="attachment-full size-full wp-image-158" alt="">															</div>
+				<div class="elementor-element elementor-element-ed02d99 elementor-widget__width-initial elementor-widget elementor-widget-heading" data-id="ed02d99" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<h2 class="elementor-heading-title elementor-size-default">Experiência na escuta com mulheres em situação de violência</h2>				</div>
+				</div>
+		<div class="elementor-element elementor-element-761aaad e-con-full e-flex e-con e-child" data-id="761aaad" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-055bf33 elementor-widget elementor-widget-image" data-id="055bf33" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
+															<img loading="lazy" decoding="async" width="156" height="150" src="site/psianapaulacarvalho.online/wp-content/uploads/2026/01/1429474-1.png" class="attachment-full size-full wp-image-48" alt="">															</div>
+				<div class="elementor-element elementor-element-da3e775 elementor-widget__width-initial elementor-widget elementor-widget-heading" data-id="da3e775" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<h2 class="elementor-heading-title elementor-size-default">Psicoterapia individual e grupal</h2>				</div>
+				</div>
+		<div class="elementor-element elementor-element-65a3057 e-con-full e-flex e-con e-child" data-id="65a3057" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-c528c8f elementor-widget elementor-widget-image" data-id="c528c8f" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
+															<img loading="lazy" decoding="async" width="160" height="150" src="site/psianapaulacarvalho.online/wp-content/uploads/2026/01/Vector-Smart-Object-1.png" class="attachment-full size-full wp-image-67" alt="">															</div>
+				<div class="elementor-element elementor-element-9483b26 elementor-widget__width-initial elementor-widget elementor-widget-heading" data-id="9483b26" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<h2 class="elementor-heading-title elementor-size-default">Atendimento online, presencial ou homecare</h2>				</div>
+				</div>
+					</div>
+				</div>
+		<div class="elementor-element elementor-element-46d858c e-flex e-con-boxed e-con e-parent" data-id="46d858c" data-element_type="container" data-e-type="container" id="sobremim">
+					<div class="e-con-inner">
+		<div class="elementor-element elementor-element-5667c34 e-con-full e-flex e-con e-child" data-id="5667c34" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-2fbc407 elementor-widget elementor-widget-image" data-id="2fbc407" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
+															<img loading="lazy" decoding="async" width="707" height="707" src="site/psianapaulacarvalho.online/wp-content/uploads/2026/01/foto-sobre-mim.png" class="attachment-large size-large wp-image-56" alt="" srcset="site/psianapaulacarvalho.online/wp-content/uploads/2026/01/foto-sobre-mim.png 707w, https://psianapaulacarvalho.online/wp-content/uploads/2026/01/foto-sobre-mim-300x300.png 300w, https://psianapaulacarvalho.online/wp-content/uploads/2026/01/foto-sobre-mim-150x150.png 150w" sizes="(max-width: 707px) 100vw, 707px">															</div>
+				</div>
+		<div class="elementor-element elementor-element-fedfc70 e-con-full e-flex e-con e-child" data-id="fedfc70" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-2770c3e elementor-widget elementor-widget-heading" data-id="2770c3e" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<h2 class="elementor-heading-title elementor-size-default">Ana Paula Carvalho</h2>				</div>
+				<div class="elementor-element elementor-element-105aeb9 elementor-widget__width-initial elementor-widget elementor-widget-text-editor" data-id="105aeb9" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+									<p>Olá, sou a Ana Paula Carvalho, psicóloga formada pela Universidade Federal do Delta do Parnaíba (UFDPAR) no Piauí, atuo na área Clínica Esquizoanalítica acompanhando e facilitando processos terapêuticos através da psicoterapia individual e grupal. Também atuo na área Hospitalar acolhendo, avaliando, orientando e acompanhando pessoas no processo de hospitalização.</p><p>Acredito numa clínica ética e comprometida com as transformações do tecido subjetivo. Assim como, em um processo terapêutico que considera os marcadores sociais que atravessam a experiência do indivíduo de ser e estar no mundo, respeitando os objetivos, o tempo psíquico e os recursos internos que cada um dispõe.</p><p>Estou esperando você para criarmos um novo caminho! Vamos juntos!!</p>								</div>
+				<div class="elementor-element elementor-element-7fd5ba9 elementor-widget elementor-widget-image" data-id="7fd5ba9" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
+																<a href="https://wa.me/559187126315?text=Ol%C3%A1!%20Vim%20do%20site%20e%20gostaria%20de%20agendar%20uma%20sess%C3%A3o%20e%20tirar%20umas%20d%C3%BAvidas%20com%20a%20Psic%C3%B3loga%20Ana%20Paula.">
+							<img loading="lazy" decoding="async" width="361" height="85" src="site/psianapaulacarvalho.online/wp-content/uploads/2026/01/botao-3.png" class="attachment-large size-large wp-image-52" alt="" srcset="site/psianapaulacarvalho.online/wp-content/uploads/2026/01/botao-3.png 361w, https://psianapaulacarvalho.online/wp-content/uploads/2026/01/botao-3-300x71.png 300w" sizes="(max-width: 361px) 100vw, 361px">								</a>
+															</div>
+				</div>
+					</div>
+				</div>
+		<div class="elementor-element elementor-element-94db19d e-flex e-con-boxed e-con e-parent" data-id="94db19d" data-element_type="container" data-e-type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+					<div class="e-con-inner">
+		<div class="elementor-element elementor-element-3eb8891 e-con-full e-flex e-con e-child" data-id="3eb8891" data-element_type="container" data-e-type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+		<div class="elementor-element elementor-element-a1f6e61 e-con-full e-flex e-con e-child" data-id="a1f6e61" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-b676145 elementor-widget__width-initial elementor-widget elementor-widget-heading" data-id="b676145" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<h2 class="elementor-heading-title elementor-size-default">Blog</h2>				</div>
+				<div class="elementor-element elementor-element-0d7e863 elementor-widget__width-initial elementor-widget elementor-widget-text-editor" data-id="0d7e863" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+									<p>Últimas publicações</p>								</div>
+				<div class="elementor-element elementor-element-9abdec4 elementor-widget__width-initial elementor-widget-divider--view-line elementor-widget elementor-widget-divider" data-id="9abdec4" data-element_type="widget" data-e-type="widget" data-widget_type="divider.default">
+							<div class="elementor-divider">
+			<span class="elementor-divider-separator">
+						</span>
+		</div>
+						</div>
+				<div class="elementor-element elementor-element-a14eec6 elementor-widget__width-initial elementor-widget elementor-widget-text-editor" data-id="a14eec6" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+									<p><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Confira as últimas publicações em nosso blog.</span></span></p>								</div>
+				</div>
+				<div class="elementor-element elementor-element-c8d1d1e elementor-posts--align-center elementor-widget__width-initial elementor-grid-mobile-2 elementor-grid-3 elementor-grid-tablet-2 elementor-posts--thumbnail-top elementor-widget elementor-widget-posts" data-id="c8d1d1e" data-element_type="widget" data-e-type="widget" data-settings="{&quot;classic_columns_mobile&quot;:&quot;2&quot;,&quot;classic_columns&quot;:&quot;3&quot;,&quot;classic_columns_tablet&quot;:&quot;2&quot;,&quot;classic_row_gap&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:35,&quot;sizes&quot;:[]},&quot;classic_row_gap_widescreen&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;classic_row_gap_laptop&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;classic_row_gap_tablet&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;classic_row_gap_mobile&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]}}" data-widget_type="posts.classic">
+				<div class="elementor-widget-container">
+							<div class="elementor-posts-container elementor-posts elementor-posts--skin-classic elementor-grid elementor-has-item-ratio" role="list">
+				<article class="elementor-post elementor-grid-item post-178 post type-post status-publish format-standard has-post-thumbnail hentry category-todos" role="listitem">
+				<a class="elementor-post__thumbnail__link" href="https://psianapaulacarvalho.online/2026/01/15/ansiedade-e-depressao-como-tratar/" tabindex="-1">
+			<div class="elementor-post__thumbnail"><img loading="lazy" decoding="async" width="299" height="448" src="site/psianapaulacarvalho.online/wp-content/uploads/2026/01/Blog-03.jpeg" class="attachment-full size-full wp-image-181" alt="" srcset="site/psianapaulacarvalho.online/wp-content/uploads/2026/01/Blog-03.jpeg 299w, https://psianapaulacarvalho.online/wp-content/uploads/2026/01/Blog-03-200x300.jpeg 200w" sizes="(max-width: 299px) 100vw, 299px"></div>
+		</a>
+				<div class="elementor-post__text">
+				<h3 class="elementor-post__title">
+			<a href="https://psianapaulacarvalho.online/2026/01/15/ansiedade-e-depressao-como-tratar/">
+				Ansiedade e Depressão como tratar?			</a>
+		</h3>
+					<div class="elementor-post__read-more-wrapper">
+		
+		<a class="elementor-post__read-more" href="https://psianapaulacarvalho.online/2026/01/15/ansiedade-e-depressao-como-tratar/" aria-label="Read more about Ansiedade e Depressão como tratar?" tabindex="-1">
+			leia mais		</a>
+
+					</div>
+				</div>
+				</article>
+				<article class="elementor-post elementor-grid-item post-183 post type-post status-publish format-standard has-post-thumbnail hentry category-todos" role="listitem">
+				<a class="elementor-post__thumbnail__link" href="https://psianapaulacarvalho.online/2026/01/15/dificuldade-com-relaciomentos/" tabindex="-1">
+			<div class="elementor-post__thumbnail"><img loading="lazy" decoding="async" width="298" height="448" src="site/psianapaulacarvalho.online/wp-content/uploads/2026/01/Blog-02.jpeg" class="attachment-full size-full wp-image-180" alt="" srcset="site/psianapaulacarvalho.online/wp-content/uploads/2026/01/Blog-02.jpeg 298w, https://psianapaulacarvalho.online/wp-content/uploads/2026/01/Blog-02-200x300.jpeg 200w" sizes="(max-width: 298px) 100vw, 298px"></div>
+		</a>
+				<div class="elementor-post__text">
+				<h3 class="elementor-post__title">
+			<a href="https://psianapaulacarvalho.online/2026/01/15/dificuldade-com-relaciomentos/">
+				Dificuldade com relaciomentos?			</a>
+		</h3>
+					<div class="elementor-post__read-more-wrapper">
+		
+		<a class="elementor-post__read-more" href="https://psianapaulacarvalho.online/2026/01/15/dificuldade-com-relaciomentos/" aria-label="Read more about Dificuldade com relaciomentos?" tabindex="-1">
+			leia mais		</a>
+
+					</div>
+				</div>
+				</article>
+				<article class="elementor-post elementor-grid-item post-185 post type-post status-publish format-standard has-post-thumbnail hentry category-todos" role="listitem">
+				<a class="elementor-post__thumbnail__link" href="https://psianapaulacarvalho.online/2026/01/15/se-sente-cansado-mentalmente/" tabindex="-1">
+			<div class="elementor-post__thumbnail"><img loading="lazy" decoding="async" width="298" height="448" src="site/psianapaulacarvalho.online/wp-content/uploads/2026/01/Blog-01.jpeg" class="attachment-full size-full wp-image-179" alt="" srcset="site/psianapaulacarvalho.online/wp-content/uploads/2026/01/Blog-01.jpeg 298w, https://psianapaulacarvalho.online/wp-content/uploads/2026/01/Blog-01-200x300.jpeg 200w" sizes="(max-width: 298px) 100vw, 298px"></div>
+		</a>
+				<div class="elementor-post__text">
+				<h3 class="elementor-post__title">
+			<a href="https://psianapaulacarvalho.online/2026/01/15/se-sente-cansado-mentalmente/">
+				Se sente cansado mentalmente?			</a>
+		</h3>
+					<div class="elementor-post__read-more-wrapper">
+		
+		<a class="elementor-post__read-more" href="https://psianapaulacarvalho.online/2026/01/15/se-sente-cansado-mentalmente/" aria-label="Read more about Se sente cansado mentalmente?" tabindex="-1">
+			leia mais		</a>
+
+					</div>
+				</div>
+				</article>
+				</div>
+		
+						</div>
+				</div>
+				</div>
+					</div>
+				</div>
+		<div class="elementor-element elementor-element-abc918b e-flex e-con-boxed e-con e-parent" data-id="abc918b" data-element_type="container" data-e-type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-71b960a elementor-widget__width-initial elementor-widget elementor-widget-heading" data-id="71b960a" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<h2 class="elementor-heading-title elementor-size-default">Pode ser diante da crise e do caos que podemos nos reorganizar e encontrar a nossa potência de vida, só precisamos nos autorizar!</h2>				</div>
+				<div class="elementor-element elementor-element-43a3873 elementor-widget elementor-widget-image" data-id="43a3873" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
+																<a href="https://wa.me/559187126315?text=Ol%C3%A1!%20Vim%20do%20site%20e%20gostaria%20de%20agendar%20uma%20sess%C3%A3o%20e%20tirar%20umas%20d%C3%BAvidas%20com%20a%20Psic%C3%B3loga%20Ana%20Paula.">
+							<img loading="lazy" decoding="async" width="360" height="85" src="site/psianapaulacarvalho.online/wp-content/uploads/2026/01/Group-1.png" class="attachment-full size-full wp-image-42" alt="" srcset="site/psianapaulacarvalho.online/wp-content/uploads/2026/01/Group-1.png 360w, https://psianapaulacarvalho.online/wp-content/uploads/2026/01/Group-1-300x71.png 300w" sizes="(max-width: 360px) 100vw, 360px">								</a>
+															</div>
+					</div>
+				</div>
+		<div class="elementor-element elementor-element-9118eb0 e-flex e-con-boxed e-con e-parent" data-id="9118eb0" data-element_type="container" data-e-type="container">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-9e9a0e2 elementor-widget elementor-widget-heading" data-id="9e9a0e2" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<h2 class="elementor-heading-title elementor-size-default">Atendimento Presencial</h2>				</div>
+				<div class="elementor-element elementor-element-4999c57 elementor-widget__width-initial elementor-widget elementor-widget-heading" data-id="4999c57" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<h2 class="elementor-heading-title elementor-size-default"><a href="https://share.google/bCGhRZuIdFsGTCyRl">Espaço Evolução – Travessa We 17, 401 Coqueiro, Ananindeua-PA, 670130-450</a></h2>				</div>
+				<div class="elementor-element elementor-element-1e5396f elementor-widget elementor-widget-image" data-id="1e5396f" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
+																<a href="https://share.google/bCGhRZuIdFsGTCyRl">
+							<img loading="lazy" decoding="async" width="834" height="447" src="site/psianapaulacarvalho.online/wp-content/uploads/2026/01/mapa.png" class="attachment-full size-full wp-image-64" alt="" srcset="site/psianapaulacarvalho.online/wp-content/uploads/2026/01/mapa.png 834w, https://psianapaulacarvalho.online/wp-content/uploads/2026/01/mapa-300x161.png 300w, https://psianapaulacarvalho.online/wp-content/uploads/2026/01/mapa-768x412.png 768w" sizes="(max-width: 834px) 100vw, 834px">								</a>
+															</div>
+				<div class="elementor-element elementor-element-2320cfc elementor-widget elementor-widget-heading" data-id="2320cfc" data-element_type="widget" data-e-type="widget" id="faq" data-widget_type="heading.default">
+					<h2 class="elementor-heading-title elementor-size-default">Perguntas Frequentes</h2>				</div>
+				<div class="elementor-element elementor-element-d28af0c animated-slow elementor-widget elementor-widget-toggle" data-id="d28af0c" data-element_type="widget" data-e-type="widget" data-settings="{&quot;_animation&quot;:&quot;none&quot;,&quot;_animation_delay&quot;:200}" data-widget_type="toggle.default">
+							<div class="elementor-toggle">
+							<div class="elementor-toggle-item">
+					<div id="elementor-tab-title-2201" class="elementor-tab-title" data-tab="1" role="button" aria-controls="elementor-tab-content-2201" aria-expanded="false">
+												<span class="elementor-toggle-icon elementor-toggle-icon-left" aria-hidden="true">
+															<span class="elementor-toggle-icon-closed"><svg class="e-font-icon-svg e-fas-caret-right" viewBox="0 0 192 512" xmlns="http://www.w3.org/2000/svg"><path d="M0 384.662V127.338c0-17.818 21.543-26.741 34.142-14.142l128.662 128.662c7.81 7.81 7.81 20.474 0 28.284L34.142 398.804C21.543 411.404 0 402.48 0 384.662z"></path></svg></span>
+								<span class="elementor-toggle-icon-opened"><svg class="elementor-toggle-icon-opened e-font-icon-svg e-fas-caret-up" viewBox="0 0 320 512" xmlns="http://www.w3.org/2000/svg"><path d="M288.662 352H31.338c-17.818 0-26.741-21.543-14.142-34.142l128.662-128.662c7.81-7.81 20.474-7.81 28.284 0l128.662 128.662c12.6 12.599 3.676 34.142-14.142 34.142z"></path></svg></span>
+													</span>
+												<a class="elementor-toggle-title" tabindex="0">Como identificar que preciso de terapia?</a>
+					</div>
+
+					<div id="elementor-tab-content-2201" class="elementor-tab-content elementor-clearfix" data-tab="1" role="region" aria-labelledby="elementor-tab-title-2201"><div data-draftjs-conductor-fragment="{&quot;blocks&quot;:[{&quot;key&quot;:&quot;64t29&quot;,&quot;text&quot;:&quot;Sim, sou uma profissional credenciada pelo conselho de psicologia regional, portanto tenho um número de registro (CRP 08/24663) que você poderá consultar.&quot;,&quot;type&quot;:&quot;unstyled&quot;,&quot;depth&quot;:0,&quot;inlineStyleRanges&quot;:[],&quot;entityRanges&quot;:[],&quot;data&quot;:{}}],&quot;entityMap&quot;:{}}">Quando há a presença de sintomas que interferem na qualidade de vida, como mudanças bruscas de comportamento, alterações constantes de humor, conflitos nos relacionamentos interpessoais, dificuldades no trabalho, etc. Também indicada para quem deseja realizar uma análise profunda sobre si, personalidade, temperamento e melhorar a sua qualidade emocional de vida.</div></div>
+				</div>
+							<div class="elementor-toggle-item">
+					<div id="elementor-tab-title-2202" class="elementor-tab-title" data-tab="2" role="button" aria-controls="elementor-tab-content-2202" aria-expanded="false">
+												<span class="elementor-toggle-icon elementor-toggle-icon-left" aria-hidden="true">
+															<span class="elementor-toggle-icon-closed"><svg class="e-font-icon-svg e-fas-caret-right" viewBox="0 0 192 512" xmlns="http://www.w3.org/2000/svg"><path d="M0 384.662V127.338c0-17.818 21.543-26.741 34.142-14.142l128.662 128.662c7.81 7.81 7.81 20.474 0 28.284L34.142 398.804C21.543 411.404 0 402.48 0 384.662z"></path></svg></span>
+								<span class="elementor-toggle-icon-opened"><svg class="elementor-toggle-icon-opened e-font-icon-svg e-fas-caret-up" viewBox="0 0 320 512" xmlns="http://www.w3.org/2000/svg"><path d="M288.662 352H31.338c-17.818 0-26.741-21.543-14.142-34.142l128.662-128.662c7.81-7.81 20.474-7.81 28.284 0l128.662 128.662c12.6 12.599 3.676 34.142-14.142 34.142z"></path></svg></span>
+													</span>
+												<a class="elementor-toggle-title" tabindex="0">Como funciona a terapia online?</a>
+					</div>
+
+					<div id="elementor-tab-content-2202" class="elementor-tab-content elementor-clearfix" data-tab="2" role="region" aria-labelledby="elementor-tab-title-2202"><div data-draftjs-conductor-fragment="{&quot;blocks&quot;:[{&quot;key&quot;:&quot;bdkhv&quot;,&quot;text&quot;:&quot;Sim, sendo uma profissional credenciada sigo o código de ética do conselho regional de psicologia onde sou registrada então você está segura.&quot;,&quot;type&quot;:&quot;unstyled&quot;,&quot;depth&quot;:0,&quot;inlineStyleRanges&quot;:[],&quot;entityRanges&quot;:[],&quot;data&quot;:{}}],&quot;entityMap&quot;:{}}">Funciona por meio da mediação das telas e aplicativos de vídeo chamadas. Oferece a mesma qualidade e compromisso de um acompanhamento presencial. Seu diferencial é a conveniência de participar do conforto e segurança de sua casa ou praticidade em estar em qualquer lugar.</div></div>
+				</div>
+							<div class="elementor-toggle-item">
+					<div id="elementor-tab-title-2203" class="elementor-tab-title" data-tab="3" role="button" aria-controls="elementor-tab-content-2203" aria-expanded="false">
+												<span class="elementor-toggle-icon elementor-toggle-icon-left" aria-hidden="true">
+															<span class="elementor-toggle-icon-closed"><svg class="e-font-icon-svg e-fas-caret-right" viewBox="0 0 192 512" xmlns="http://www.w3.org/2000/svg"><path d="M0 384.662V127.338c0-17.818 21.543-26.741 34.142-14.142l128.662 128.662c7.81 7.81 7.81 20.474 0 28.284L34.142 398.804C21.543 411.404 0 402.48 0 384.662z"></path></svg></span>
+								<span class="elementor-toggle-icon-opened"><svg class="elementor-toggle-icon-opened e-font-icon-svg e-fas-caret-up" viewBox="0 0 320 512" xmlns="http://www.w3.org/2000/svg"><path d="M288.662 352H31.338c-17.818 0-26.741-21.543-14.142-34.142l128.662-128.662c7.81-7.81 20.474-7.81 28.284 0l128.662 128.662c12.6 12.599 3.676 34.142-14.142 34.142z"></path></svg></span>
+													</span>
+												<a class="elementor-toggle-title" tabindex="0">Aceita plano de saúde?</a>
+					</div>
+
+					<div id="elementor-tab-content-2203" class="elementor-tab-content elementor-clearfix" data-tab="3" role="region" aria-labelledby="elementor-tab-title-2203"><p>O acompanhamento é particular, porém você pode usar seu plano de saúde para reembolso. Você paga pela sessão e recebe uma nota fiscal, a partir daí pode pedir a devolução do valor ao seu plano de saúde. Verifique junto ao seu plano e tire as suas dúvidas relacionadas ao processo.</p></div>
+				</div>
+								</div>
+						</div>
+					</div>
+				</div>
+		<div class="elementor-element elementor-element-e209ff1 e-flex e-con-boxed e-con e-parent" data-id="e209ff1" data-element_type="container" data-e-type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+					<div class="e-con-inner">
+		<div class="elementor-element elementor-element-3434f56 e-con-full e-flex e-con e-child" data-id="3434f56" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-f5ae6e4 elementor-widget elementor-widget-image" data-id="f5ae6e4" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
+																<a href="https://psianapaulacarvalho.online/">
+							<img loading="lazy" decoding="async" width="289" height="134" src="site/psianapaulacarvalho.online/wp-content/uploads/2026/01/logo-rodape-nova-ana-paula.png" class="attachment-full size-full wp-image-172" alt="">								</a>
+															</div>
+				</div>
+		<div class="elementor-element elementor-element-bfa9f2f e-con-full e-flex e-con e-child" data-id="bfa9f2f" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-6b73766 premium-ham-slide elementor-widget-tablet__width-initial elementor-widget-mobile__width-initial premium-nav-hor premium-slide-auto premium-nav-none elementor-widget elementor-widget-premium-nav-menu premium-ver-hamburger-menu" data-id="6b73766" data-element_type="widget" data-e-type="widget" data-settings="{&quot;submenu_icon&quot;:{&quot;value&quot;:&quot;fas fa-angle-down&quot;,&quot;library&quot;:&quot;fa-solid&quot;},&quot;submenu_item_icon&quot;:{&quot;value&quot;:&quot;&quot;,&quot;library&quot;:&quot;&quot;}}" data-widget_type="premium-nav-menu.default">
+				<div class="elementor-widget-container">
+							<div data-settings="{&quot;breakpoint&quot;:1024,&quot;mobileLayout&quot;:&quot;slide&quot;,&quot;mainLayout&quot;:&quot;hor&quot;,&quot;stretchDropdown&quot;:false,&quot;hoverEffect&quot;:&quot;&quot;,&quot;submenuEvent&quot;:&quot;hover&quot;,&quot;submenuTrigger&quot;:&quot;item&quot;,&quot;closeAfterClick&quot;:false,&quot;renderMobileMenu&quot;:true}" class="premium-nav-widget-container premium-nav-pointer-none" style="visibility: inherit; opacity: inherit;">
+			<div class="premium-ver-inner-container">
+									<div class="premium-hamburger-toggle premium-mobile-menu-icon" role="button" aria-label="Toggle Menu">
+						<span class="premium-toggle-text">
+							<i aria-hidden="true" class="fas fa-bars"></i>						</span>
+						<span class="premium-toggle-close">
+							<i aria-hidden="true" class="fas fa-times"></i>						</span>
+					</div>
+											<div class="premium-nav-menu-container">
+							<ul id="menu-menu-principal-2" class="premium-nav-menu premium-main-nav-menu"><li class="menu-item menu-item-type-custom menu-item-object-custom premium-nav-menu-item premium-item-anchor"><a href="#terapia" class="menu-link premium-menu-link premium-menu-link-parent premium-lq__none">Por que terapia?</a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom premium-nav-menu-item premium-item-anchor"><a href="#comopossoajudar" class="menu-link premium-menu-link premium-menu-link-parent premium-lq__none">Como posso ajudar</a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom premium-nav-menu-item premium-item-anchor"><a href="#sobremim" class="menu-link premium-menu-link premium-menu-link-parent premium-lq__none">Sobre mim</a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom premium-nav-menu-item premium-item-anchor"><a href="#faq" class="menu-link premium-menu-link premium-menu-link-parent premium-lq__none">FAQ</a></li>
+</ul>						</div>
+											<div class="premium-nav-slide-overlay"></div>
+					<div class="premium-mobile-menu-outer-container">
+						<div class="premium-mobile-menu-close" role="button" aria-label="Close Menu">
+							<i aria-hidden="true" class="fas fa-times"></i>							<span class="premium-toggle-close"></span>
+						</div>
+												<div class="premium-mobile-menu-container">
+															<ul id="menu-menu-principal-2" class="premium-mobile-menu premium-main-mobile-menu premium-main-nav-menu"><li class="menu-item menu-item-type-custom menu-item-object-custom premium-nav-menu-item premium-item-anchor"><a href="#terapia" class="menu-link premium-menu-link premium-menu-link-parent premium-lq__none">Por que terapia?</a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom premium-nav-menu-item premium-item-anchor"><a href="#comopossoajudar" class="menu-link premium-menu-link premium-menu-link-parent premium-lq__none">Como posso ajudar</a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom premium-nav-menu-item premium-item-anchor"><a href="#sobremim" class="menu-link premium-menu-link premium-menu-link-parent premium-lq__none">Sobre mim</a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom premium-nav-menu-item premium-item-anchor"><a href="#faq" class="menu-link premium-menu-link premium-menu-link-parent premium-lq__none">FAQ</a></li>
+</ul>														</div>
+						</div>				</div>
+			</div>
+							</div>
+				</div>
+				</div>
+		<div class="elementor-element elementor-element-e21fb63 e-con-full e-flex e-con e-child" data-id="e21fb63" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-174a556 elementor-widget-mobile__width-inherit elementor-widget-tablet__width-inherit elementor-widget elementor-widget-heading" data-id="174a556" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<h2 class="elementor-heading-title elementor-size-default">CRP: 10/09594</h2>				</div>
+				</div>
+		<div class="elementor-element elementor-element-3622658 e-con-full e-flex e-con e-child" data-id="3622658" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-ed28139 elementor-widget__width-initial elementor-widget elementor-widget-text-editor" data-id="ed28139" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+									<p>Atenção: Este site não oferece atendimento imediato a pessoas em crise suicida. Em caso de crise ligue para o CVV – 188. Em caso de emergência, procure o hospital mais próximo. Havendo risco de morte, ligue imediatamente para o SAMU (telefone 192).</p>								</div>
+				<div class="elementor-element elementor-element-ee0b3e6 elementor-widget__width-initial elementor-widget elementor-widget-text-editor" data-id="ee0b3e6" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+									<p><span style="color: #ffffff;">Todos os direitos reservados para Ana Paula Carvalho&nbsp; &nbsp; |&nbsp; &nbsp; Desenvolvido por <a style="color: #ffffff;" href="https://evo360graus.com.br/">Evo360graus.</a></span></p>								</div>
+				</div>
+					</div>
+				</div>
+				</div>
+		
+
+<div class="joinchat joinchat--right joinchat--btn joinchat--show joinchat--tooltip" data-settings="{&quot;telephone&quot;:&quot;559187126315&quot;,&quot;mobile_only&quot;:false,&quot;button_delay&quot;:3,&quot;whatsapp_web&quot;:false,&quot;qr&quot;:false,&quot;message_views&quot;:2,&quot;message_delay&quot;:-10,&quot;message_badge&quot;:false,&quot;message_send&quot;:&quot;Olá! Vim do site e gostaria de agendar uma sessão e tirar umas dúvidas com a Psicóloga Ana Paula.&quot;,&quot;message_hash&quot;:&quot;&quot;}" aria-hidden="false" style="transform: scale3d(1, 1, 1);">
+	<div class="joinchat__button" role="button" tabindex="0" aria-label="Contato do WhatsApp">
+							</div>
+			</div>
+			
+			<link rel="stylesheet" id="joinchat-css" href="site/psianapaulacarvalho.online/wp-content/plugins/creame-whatsapp-me/public/css/joinchat-btn.min__qea17e404.css" media="all">
+
+
+
+
+
+
+
+
+
+<span id="elementor-device-mode" class="elementor-screen-only"></span>
+
+
+
+
+
+
+
+
+
+
+
+
+<svg style="display: none;" class="e-font-icon-svg-symbols"></svg>
+			
+			
+
+	
+
+
+
+
+
+<div data-wd3-banner style="position:fixed;z-index:2147483647;left:16px;bottom:16px;max-width:min(560px,calc(100vw - 32px));align-items:center;gap:12px;padding:12px 14px;border-radius:12px;background:rgba(5,5,5,.92);color:#e8e8e8;border:1px solid #1d1d1d;box-shadow:0 8px 30px rgba(0,0,0,.35);font:13px/1.45 ui-sans-serif,system-ui,-apple-system,'Segoe UI',sans-serif;backdrop-filter:blur(8px)">
+  <span style="width:8px;height:8px;border-radius:50%;background:#00ffa3;flex:none"></span>
+  <span>Versão estática, sem animações. Para ver o site vivo, rode no terminal, nesta pasta: <b style="color:#00ffa3">python3 serve.py --open</b> (Windows: <b style="color:#00ffa3">py serve.py --open</b>). Passo a passo em <b style="color:#00ffa3">Como rodar.md</b>.</span>
+  <button type="button" onclick="this.parentNode.remove()" aria-label="Fechar" style="flex:none;background:none;border:0;color:#8a8a8a;font-size:18px;cursor:pointer;padding:0 2px">×</button>
+</div>
+</body></html>

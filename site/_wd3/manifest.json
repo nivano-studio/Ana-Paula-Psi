@@ -1,0 +1,1118 @@
+{
+ "entryUrl": "https://psianapaulacarvalho.online/",
+ "capturedAt": "2026-12-03T02:08:58+00:00",
+ "indexHtml": {
+  "kind": "snapshot",
+  "description": "DOM renderizado (depois do JS), sem os scripts do site; CSS gerado em runtime em site/_runtime/style-*.css; <canvas> ficam vazios (o desenho só existe no site vivo)",
+  "runtimeStyles": 6
+ },
+ "files": [
+  {
+   "url": "https://psianapaulacarvalho.online/favicon.ico",
+   "file": "site/psianapaulacarvalho.online/favicon.ico",
+   "type": "image/png",
+   "resourceType": "other",
+   "size": 978,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop"
+   ]
+  },
+  {
+   "url": "https://psianapaulacarvalho.online/",
+   "file": "site/psianapaulacarvalho.online/index.html",
+   "type": "text/html",
+   "resourceType": "document",
+   "size": 173132,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ]
+  },
+  {
+   "url": "https://psianapaulacarvalho.online/wp-content/plugins/creame-whatsapp-me/public/css/joinchat-btn.min.css?ver=6.0.9",
+   "file": "site/psianapaulacarvalho.online/wp-content/plugins/creame-whatsapp-me/public/css/joinchat-btn.min__qea17e404.css",
+   "type": "text/css",
+   "resourceType": "stylesheet",
+   "size": 6628,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://psianapaulacarvalho.online/wp-content/plugins/creame-whatsapp-me/public/js/joinchat.min.js?ver=6.0.9",
+   "file": "site/psianapaulacarvalho.online/wp-content/plugins/creame-whatsapp-me/public/js/joinchat.min__qea17e404.js",
+   "type": "text/javascript",
+   "resourceType": "script",
+   "size": 9655,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://psianapaulacarvalho.online/wp-content/plugins/elementor-pro/assets/css/widget-posts.min.css?ver=3.34.0",
+   "file": "site/psianapaulacarvalho.online/wp-content/plugins/elementor-pro/assets/css/widget-posts.min__q0f103177.css",
+   "type": "text/css",
+   "resourceType": "stylesheet",
+   "size": 16951,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://psianapaulacarvalho.online/wp-content/plugins/elementor-pro/assets/js/elements-handlers.min.js?ver=3.34.0",
+   "file": "site/psianapaulacarvalho.online/wp-content/plugins/elementor-pro/assets/js/elements-handlers.min__q0f103177.js",
+   "type": "text/javascript",
+   "resourceType": "script",
+   "size": 44258,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://psianapaulacarvalho.online/wp-content/plugins/elementor-pro/assets/js/frontend.min.js?ver=3.34.0",
+   "file": "site/psianapaulacarvalho.online/wp-content/plugins/elementor-pro/assets/js/frontend.min__q0f103177.js",
+   "type": "text/javascript",
+   "resourceType": "script",
+   "size": 24047,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://psianapaulacarvalho.online/wp-content/plugins/elementor-pro/assets/js/load-more.8b46f464e573feab5dd7.bundle.min.js",
+   "file": "site/psianapaulacarvalho.online/wp-content/plugins/elementor-pro/assets/js/load-more.8b46f464e573feab5dd7.bundle.min.js",
+   "type": "text/javascript",
+   "resourceType": "script",
+   "size": 5346,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://psianapaulacarvalho.online/wp-content/plugins/elementor-pro/assets/js/posts.aec59265318492b89cb5.bundle.min.js",
+   "file": "site/psianapaulacarvalho.online/wp-content/plugins/elementor-pro/assets/js/posts.aec59265318492b89cb5.bundle.min.js",
+   "type": "text/javascript",
+   "resourceType": "script",
+   "size": 3317,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://psianapaulacarvalho.online/wp-content/plugins/elementor-pro/assets/js/webpack-pro.runtime.min.js?ver=3.34.0",
+   "file": "site/psianapaulacarvalho.online/wp-content/plugins/elementor-pro/assets/js/webpack-pro.runtime.min__q0f103177.js",
+   "type": "text/javascript",
+   "resourceType": "script",
+   "size": 6248,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://psianapaulacarvalho.online/wp-content/plugins/elementor/assets/css/conditionals/shapes.min.css?ver=3.35.8",
+   "file": "site/psianapaulacarvalho.online/wp-content/plugins/elementor/assets/css/conditionals/shapes.min__q8fdeb9b1.css",
+   "type": "text/css",
+   "resourceType": "stylesheet",
+   "size": 645,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://psianapaulacarvalho.online/wp-content/plugins/elementor/assets/css/widget-divider.min.css?ver=3.35.8",
+   "file": "site/psianapaulacarvalho.online/wp-content/plugins/elementor/assets/css/widget-divider.min__q8fdeb9b1.css",
+   "type": "text/css",
+   "resourceType": "stylesheet",
+   "size": 4258,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://psianapaulacarvalho.online/wp-content/plugins/elementor/assets/css/widget-heading.min.css?ver=3.35.8",
+   "file": "site/psianapaulacarvalho.online/wp-content/plugins/elementor/assets/css/widget-heading.min__q8fdeb9b1.css",
+   "type": "text/css",
+   "resourceType": "stylesheet",
+   "size": 560,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://psianapaulacarvalho.online/wp-content/plugins/elementor/assets/css/widget-image.min.css?ver=3.35.8",
+   "file": "site/psianapaulacarvalho.online/wp-content/plugins/elementor/assets/css/widget-image.min__q8fdeb9b1.css",
+   "type": "text/css",
+   "resourceType": "stylesheet",
+   "size": 214,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://psianapaulacarvalho.online/wp-content/plugins/elementor/assets/js/frontend-modules.min.js?ver=3.35.8",
+   "file": "site/psianapaulacarvalho.online/wp-content/plugins/elementor/assets/js/frontend-modules.min__q8fdeb9b1.js",
+   "type": "text/javascript",
+   "resourceType": "script",
+   "size": 50503,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://psianapaulacarvalho.online/wp-content/plugins/elementor/assets/js/frontend.min.js?ver=3.35.8",
+   "file": "site/psianapaulacarvalho.online/wp-content/plugins/elementor/assets/js/frontend.min__q8fdeb9b1.js",
+   "type": "text/javascript",
+   "resourceType": "script",
+   "size": 31928,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://psianapaulacarvalho.online/wp-content/plugins/elementor/assets/js/shared-frontend-handlers.03caa53373b56d3bab67.bundle.min.js",
+   "file": "site/psianapaulacarvalho.online/wp-content/plugins/elementor/assets/js/shared-frontend-handlers.03caa53373b56d3bab67.bundle.min.js",
+   "type": "text/javascript",
+   "resourceType": "script",
+   "size": 8481,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://psianapaulacarvalho.online/wp-content/plugins/elementor/assets/js/text-editor.45609661e409413f1cef.bundle.min.js",
+   "file": "site/psianapaulacarvalho.online/wp-content/plugins/elementor/assets/js/text-editor.45609661e409413f1cef.bundle.min.js",
+   "type": "text/javascript",
+   "resourceType": "script",
+   "size": 1348,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://psianapaulacarvalho.online/wp-content/plugins/elementor/assets/js/toggle.2a177a3ef4785d3dfbc5.bundle.min.js",
+   "file": "site/psianapaulacarvalho.online/wp-content/plugins/elementor/assets/js/toggle.2a177a3ef4785d3dfbc5.bundle.min.js",
+   "type": "text/javascript",
+   "resourceType": "script",
+   "size": 3769,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://psianapaulacarvalho.online/wp-content/plugins/elementor/assets/js/webpack.runtime.min.js?ver=3.35.8",
+   "file": "site/psianapaulacarvalho.online/wp-content/plugins/elementor/assets/js/webpack.runtime.min__q8fdeb9b1.js",
+   "type": "text/javascript",
+   "resourceType": "script",
+   "size": 5722,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://psianapaulacarvalho.online/wp-content/plugins/elementor/assets/lib/animations/styles/e-animation-grow.min.css?ver=3.35.8",
+   "file": "site/psianapaulacarvalho.online/wp-content/plugins/elementor/assets/lib/animations/styles/e-animation-grow.min__q8fdeb9b1.css",
+   "type": "text/css",
+   "resourceType": "stylesheet",
+   "size": 198,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://psianapaulacarvalho.online/wp-content/plugins/elementor/assets/lib/font-awesome/css/all.min.css?ver=4.11.71",
+   "file": "site/psianapaulacarvalho.online/wp-content/plugins/elementor/assets/lib/font-awesome/css/all.min__qa7d1ad0c.css",
+   "type": "text/css",
+   "resourceType": "stylesheet",
+   "size": 59344,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "mobile",
+    "desktop"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://psianapaulacarvalho.online/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-solid-900.woff2",
+   "file": "site/psianapaulacarvalho.online/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-solid-900.woff2",
+   "type": "font/woff2",
+   "resourceType": "font",
+   "size": 78196,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "mobile",
+    "desktop"
+   ]
+  },
+  {
+   "url": "https://psianapaulacarvalho.online/wp-content/plugins/premium-addons-for-elementor/assets/frontend/min-css/liquid-glass.min.css?ver=4.11.71",
+   "file": "site/psianapaulacarvalho.online/wp-content/plugins/premium-addons-for-elementor/assets/frontend/min-css/liquid-glass.min__qa7d1ad0c.css",
+   "type": "text/css",
+   "resourceType": "stylesheet",
+   "size": 8405,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://psianapaulacarvalho.online/wp-content/plugins/premium-addons-for-elementor/assets/frontend/min-js/elements-handler.min.js?ver=4.11.71",
+   "file": "site/psianapaulacarvalho.online/wp-content/plugins/premium-addons-for-elementor/assets/frontend/min-js/elements-handler.min__qa7d1ad0c.js",
+   "type": "text/javascript",
+   "resourceType": "script",
+   "size": 179,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://psianapaulacarvalho.online/wp-content/plugins/premium-addons-for-elementor/assets/frontend/min-js/lottie.min.js?ver=4.11.71",
+   "file": "site/psianapaulacarvalho.online/wp-content/plugins/premium-addons-for-elementor/assets/frontend/min-js/lottie.min__qa7d1ad0c.js",
+   "type": "text/javascript",
+   "resourceType": "script",
+   "size": 257595,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ],
+   "library": {
+    "name": "lottie",
+    "version": null
+   },
+   "role": "library"
+  },
+  {
+   "url": "https://psianapaulacarvalho.online/wp-content/plugins/premium-addons-for-elementor/assets/frontend/min-js/premium-nav-menu.min.js?ver=4.11.71",
+   "file": "site/psianapaulacarvalho.online/wp-content/plugins/premium-addons-for-elementor/assets/frontend/min-js/premium-nav-menu.min__qa7d1ad0c.js",
+   "type": "text/javascript",
+   "resourceType": "script",
+   "size": 11150,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://psianapaulacarvalho.online/wp-content/plugins/ultimate-post-kit/assets/css/upk-site.css?ver=4.0.22",
+   "file": "site/psianapaulacarvalho.online/wp-content/plugins/ultimate-post-kit/assets/css/upk-site__qcaabc8d3.css",
+   "type": "text/css",
+   "resourceType": "stylesheet",
+   "size": 39642,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://psianapaulacarvalho.online/wp-content/plugins/ultimate-post-kit/assets/js/upk-site.min.js?ver=4.0.22",
+   "file": "site/psianapaulacarvalho.online/wp-content/plugins/ultimate-post-kit/assets/js/upk-site.min__qcaabc8d3.js",
+   "type": "text/javascript",
+   "resourceType": "script",
+   "size": 407,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://psianapaulacarvalho.online/wp-content/themes/astra/assets/css/minified/main.min.css?ver=4.12.0",
+   "file": "site/psianapaulacarvalho.online/wp-content/themes/astra/assets/css/minified/main.min__qae562b6e.css",
+   "type": "text/css",
+   "resourceType": "stylesheet",
+   "size": 45731,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://psianapaulacarvalho.online/wp-content/themes/astra/assets/js/minified/flexibility.min.js?ver=4.12.0",
+   "file": "site/psianapaulacarvalho.online/wp-content/themes/astra/assets/js/minified/flexibility.min__qae562b6e.js",
+   "type": "text/javascript",
+   "resourceType": "script",
+   "size": 15525,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://psianapaulacarvalho.online/wp-content/themes/astra/assets/js/minified/frontend.min.js?ver=4.12.0",
+   "file": "site/psianapaulacarvalho.online/wp-content/themes/astra/assets/js/minified/frontend.min__qae562b6e.js",
+   "type": "text/javascript",
+   "resourceType": "script",
+   "size": 25965,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://psianapaulacarvalho.online/wp-content/uploads/2026/01/1013370.png",
+   "file": "site/psianapaulacarvalho.online/wp-content/uploads/2026/01/1013370.png",
+   "type": "image/png",
+   "resourceType": "image",
+   "size": 2783,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "mobile"
+   ]
+  },
+  {
+   "url": "https://psianapaulacarvalho.online/wp-content/uploads/2026/01/1429474-1.png",
+   "file": "site/psianapaulacarvalho.online/wp-content/uploads/2026/01/1429474-1.png",
+   "type": "image/png",
+   "resourceType": "image",
+   "size": 6510,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ]
+  },
+  {
+   "url": "https://psianapaulacarvalho.online/wp-content/uploads/2026/01/4897896.png",
+   "file": "site/psianapaulacarvalho.online/wp-content/uploads/2026/01/4897896.png",
+   "type": "image/png",
+   "resourceType": "image",
+   "size": 2933,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "mobile"
+   ]
+  },
+  {
+   "url": "https://psianapaulacarvalho.online/wp-content/uploads/2026/01/Ana-paula.png",
+   "file": "site/psianapaulacarvalho.online/wp-content/uploads/2026/01/Ana-paula.png",
+   "type": "image/png",
+   "resourceType": "image",
+   "size": 371220,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "mobile"
+   ]
+  },
+  {
+   "url": "https://psianapaulacarvalho.online/wp-content/uploads/2026/01/Blog-01.jpeg",
+   "file": "site/psianapaulacarvalho.online/wp-content/uploads/2026/01/Blog-01.jpeg",
+   "type": "image/jpeg",
+   "resourceType": "image",
+   "size": 41294,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "mobile",
+    "desktop"
+   ]
+  },
+  {
+   "url": "https://psianapaulacarvalho.online/wp-content/uploads/2026/01/Blog-02.jpeg",
+   "file": "site/psianapaulacarvalho.online/wp-content/uploads/2026/01/Blog-02.jpeg",
+   "type": "image/jpeg",
+   "resourceType": "image",
+   "size": 21416,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ]
+  },
+  {
+   "url": "https://psianapaulacarvalho.online/wp-content/uploads/2026/01/Blog-03.jpeg",
+   "file": "site/psianapaulacarvalho.online/wp-content/uploads/2026/01/Blog-03.jpeg",
+   "type": "image/jpeg",
+   "resourceType": "image",
+   "size": 44271,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ]
+  },
+  {
+   "url": "https://psianapaulacarvalho.online/wp-content/uploads/2026/01/Camada-11-1.png",
+   "file": "site/psianapaulacarvalho.online/wp-content/uploads/2026/01/Camada-11-1.png",
+   "type": "image/png",
+   "resourceType": "image",
+   "size": 8664,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ]
+  },
+  {
+   "url": "https://psianapaulacarvalho.online/wp-content/uploads/2026/01/Camada-23-copiar-3.png",
+   "file": "site/psianapaulacarvalho.online/wp-content/uploads/2026/01/Camada-23-copiar-3.png",
+   "type": "text/html",
+   "resourceType": "image",
+   "size": 133382,
+   "status": 404,
+   "party": "first",
+   "passes": [
+    "desktop"
+   ]
+  },
+  {
+   "url": "https://psianapaulacarvalho.online/wp-content/uploads/2026/01/Group-1.png",
+   "file": "site/psianapaulacarvalho.online/wp-content/uploads/2026/01/Group-1.png",
+   "type": "image/png",
+   "resourceType": "image",
+   "size": 2908,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ]
+  },
+  {
+   "url": "https://psianapaulacarvalho.online/wp-content/uploads/2026/01/Layer-3.png",
+   "file": "site/psianapaulacarvalho.online/wp-content/uploads/2026/01/Layer-3.png",
+   "type": "image/png",
+   "resourceType": "image",
+   "size": 3986,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "mobile"
+   ]
+  },
+  {
+   "url": "https://psianapaulacarvalho.online/wp-content/uploads/2026/01/Layer-4.png",
+   "file": "site/psianapaulacarvalho.online/wp-content/uploads/2026/01/Layer-4.png",
+   "type": "image/png",
+   "resourceType": "image",
+   "size": 1559,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "mobile"
+   ]
+  },
+  {
+   "url": "https://psianapaulacarvalho.online/wp-content/uploads/2026/01/Layer-5.png",
+   "file": "site/psianapaulacarvalho.online/wp-content/uploads/2026/01/Layer-5.png",
+   "type": "image/png",
+   "resourceType": "image",
+   "size": 2686,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "mobile"
+   ]
+  },
+  {
+   "url": "https://psianapaulacarvalho.online/wp-content/uploads/2026/01/Vector-Smart-Object-1.png",
+   "file": "site/psianapaulacarvalho.online/wp-content/uploads/2026/01/Vector-Smart-Object-1.png",
+   "type": "image/png",
+   "resourceType": "image",
+   "size": 6504,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ]
+  },
+  {
+   "url": "https://psianapaulacarvalho.online/wp-content/uploads/2026/01/botao-1.png",
+   "file": "site/psianapaulacarvalho.online/wp-content/uploads/2026/01/botao-1.png",
+   "type": "image/png",
+   "resourceType": "image",
+   "size": 5644,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ]
+  },
+  {
+   "url": "https://psianapaulacarvalho.online/wp-content/uploads/2026/01/botao-2.png",
+   "file": "site/psianapaulacarvalho.online/wp-content/uploads/2026/01/botao-2.png",
+   "type": "image/png",
+   "resourceType": "image",
+   "size": 5595,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ]
+  },
+  {
+   "url": "https://psianapaulacarvalho.online/wp-content/uploads/2026/01/botao-3.png",
+   "file": "site/psianapaulacarvalho.online/wp-content/uploads/2026/01/botao-3.png",
+   "type": "image/png",
+   "resourceType": "image",
+   "size": 5935,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ]
+  },
+  {
+   "url": "https://psianapaulacarvalho.online/wp-content/uploads/2026/01/coracao-partido.png",
+   "file": "site/psianapaulacarvalho.online/wp-content/uploads/2026/01/coracao-partido.png",
+   "type": "image/png",
+   "resourceType": "image",
+   "size": 1941,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "mobile"
+   ]
+  },
+  {
+   "url": "https://psianapaulacarvalho.online/wp-content/uploads/2026/01/cropped-logo-topo-nova-ana-paula-Copia-e1768508808615-180x180.png",
+   "file": "site/psianapaulacarvalho.online/wp-content/uploads/2026/01/cropped-logo-topo-nova-ana-paula-Copia-e1768508808615-180x180.png",
+   "type": "image/png",
+   "resourceType": "other",
+   "size": 10790,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop"
+   ]
+  },
+  {
+   "url": "https://psianapaulacarvalho.online/wp-content/uploads/2026/01/cropped-logo-topo-nova-ana-paula-Copia-e1768508808615-192x192.png",
+   "file": "site/psianapaulacarvalho.online/wp-content/uploads/2026/01/cropped-logo-topo-nova-ana-paula-Copia-e1768508808615-192x192.png",
+   "type": "image/png",
+   "resourceType": "other",
+   "size": 11855,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop"
+   ]
+  },
+  {
+   "url": "https://psianapaulacarvalho.online/wp-content/uploads/2026/01/cropped-logo-topo-nova-ana-paula-Copia-e1768508808615-32x32.png",
+   "file": "site/psianapaulacarvalho.online/wp-content/uploads/2026/01/cropped-logo-topo-nova-ana-paula-Copia-e1768508808615-32x32.png",
+   "type": "image/png",
+   "resourceType": "other",
+   "size": 978,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "mobile",
+    "desktop"
+   ]
+  },
+  {
+   "url": "https://psianapaulacarvalho.online/wp-content/uploads/2026/01/foto-sobre-mim.png",
+   "file": "site/psianapaulacarvalho.online/wp-content/uploads/2026/01/foto-sobre-mim.png",
+   "type": "image/png",
+   "resourceType": "image",
+   "size": 854490,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ]
+  },
+  {
+   "url": "https://psianapaulacarvalho.online/wp-content/uploads/2026/01/foto-topo-1.png",
+   "file": "site/psianapaulacarvalho.online/wp-content/uploads/2026/01/foto-topo-1.png",
+   "type": "image/png",
+   "resourceType": "image",
+   "size": 809093,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ]
+  },
+  {
+   "url": "https://psianapaulacarvalho.online/wp-content/uploads/2026/01/fundo-topo.png",
+   "file": "site/psianapaulacarvalho.online/wp-content/uploads/2026/01/fundo-topo.png",
+   "type": "image/png",
+   "resourceType": "image",
+   "size": 15657,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ]
+  },
+  {
+   "url": "https://psianapaulacarvalho.online/wp-content/uploads/2026/01/icone-ana-paula.png",
+   "file": "site/psianapaulacarvalho.online/wp-content/uploads/2026/01/icone-ana-paula.png",
+   "type": "image/png",
+   "resourceType": "image",
+   "size": 5318,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ]
+  },
+  {
+   "url": "https://psianapaulacarvalho.online/wp-content/uploads/2026/01/img-sintomas-com-icones.png",
+   "file": "site/psianapaulacarvalho.online/wp-content/uploads/2026/01/img-sintomas-com-icones.png",
+   "type": "image/png",
+   "resourceType": "image",
+   "size": 430104,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop"
+   ]
+  },
+  {
+   "url": "https://psianapaulacarvalho.online/wp-content/uploads/2026/01/logo-rodape-nova-ana-paula.png",
+   "file": "site/psianapaulacarvalho.online/wp-content/uploads/2026/01/logo-rodape-nova-ana-paula.png",
+   "type": "image/png",
+   "resourceType": "image",
+   "size": 9188,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ]
+  },
+  {
+   "url": "https://psianapaulacarvalho.online/wp-content/uploads/2026/01/logo-topo-nova-ana-paula.png",
+   "file": "site/psianapaulacarvalho.online/wp-content/uploads/2026/01/logo-topo-nova-ana-paula.png",
+   "type": "image/png",
+   "resourceType": "image",
+   "size": 13323,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ]
+  },
+  {
+   "url": "https://psianapaulacarvalho.online/wp-content/uploads/2026/01/mapa.png",
+   "file": "site/psianapaulacarvalho.online/wp-content/uploads/2026/01/mapa.png",
+   "type": "image/png",
+   "resourceType": "image",
+   "size": 625887,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ]
+  },
+  {
+   "url": "https://psianapaulacarvalho.online/wp-content/uploads/2026/01/ouco-1.png",
+   "file": "site/psianapaulacarvalho.online/wp-content/uploads/2026/01/ouco-1.png",
+   "type": "image/png",
+   "resourceType": "image",
+   "size": 6728,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ]
+  },
+  {
+   "url": "https://psianapaulacarvalho.online/wp-content/uploads/2026/01/silencio-1-1.png",
+   "file": "site/psianapaulacarvalho.online/wp-content/uploads/2026/01/silencio-1-1.png",
+   "type": "image/png",
+   "resourceType": "image",
+   "size": 3163,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ]
+  },
+  {
+   "url": "https://psianapaulacarvalho.online/wp-content/uploads/elementor/css/custom-frontend.min.css?ver=1791313941",
+   "file": "site/psianapaulacarvalho.online/wp-content/uploads/elementor/css/custom-frontend.min__qe0c60b16.css",
+   "type": "text/css",
+   "resourceType": "stylesheet",
+   "size": 54866,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://psianapaulacarvalho.online/wp-content/uploads/elementor/css/custom-widget-toggle.min.css?ver=1791313941",
+   "file": "site/psianapaulacarvalho.online/wp-content/uploads/elementor/css/custom-widget-toggle.min__qe0c60b16.css",
+   "type": "text/css",
+   "resourceType": "stylesheet",
+   "size": 1547,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://psianapaulacarvalho.online/wp-content/uploads/elementor/css/post-6.css?ver=1791313941",
+   "file": "site/psianapaulacarvalho.online/wp-content/uploads/elementor/css/post-6__qe0c60b16.css",
+   "type": "text/css",
+   "resourceType": "stylesheet",
+   "size": 1328,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://psianapaulacarvalho.online/wp-content/uploads/elementor/css/post-9.css?ver=1791313941",
+   "file": "site/psianapaulacarvalho.online/wp-content/uploads/elementor/css/post-9__qe0c60b16.css",
+   "type": "text/css",
+   "resourceType": "stylesheet",
+   "size": 116261,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://psianapaulacarvalho.online/wp-content/uploads/premium-addons-elementor/pafe-9.css?ver=1796263032",
+   "file": "site/psianapaulacarvalho.online/wp-content/uploads/premium-addons-elementor/pafe-9__q64f7e1e9.css",
+   "type": "text/css",
+   "resourceType": "stylesheet",
+   "size": 52699,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://psianapaulacarvalho.online/wp-includes/css/dashicons.min.css?ver=7.1.5",
+   "file": "site/psianapaulacarvalho.online/wp-includes/css/dashicons.min__qd1fe3dbf.css",
+   "type": "text/css",
+   "resourceType": "stylesheet",
+   "size": 59004,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://psianapaulacarvalho.online/wp-includes/js/dist/hooks.min.js?ver=f0f188028580e8dc1255",
+   "file": "site/psianapaulacarvalho.online/wp-includes/js/dist/hooks.min__q158a3452.js",
+   "type": "text/javascript",
+   "resourceType": "script",
+   "size": 5107,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://psianapaulacarvalho.online/wp-includes/js/dist/i18n.min.js?ver=1dfe7db3940c23ea9216",
+   "file": "site/psianapaulacarvalho.online/wp-includes/js/dist/i18n.min__q60189b8e.js",
+   "type": "text/javascript",
+   "resourceType": "script",
+   "size": 5791,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://psianapaulacarvalho.online/wp-includes/js/imagesloaded.min.js?ver=5.0.0",
+   "file": "site/psianapaulacarvalho.online/wp-includes/js/imagesloaded.min__qfff6b344.js",
+   "type": "text/javascript",
+   "resourceType": "script",
+   "size": 5520,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://psianapaulacarvalho.online/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1",
+   "file": "site/psianapaulacarvalho.online/wp-includes/js/jquery/jquery-migrate.min__qed1ec5e4.js",
+   "type": "text/javascript",
+   "resourceType": "script",
+   "size": 13577,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://psianapaulacarvalho.online/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+   "file": "site/psianapaulacarvalho.online/wp-includes/js/jquery/jquery.min__qc8a53ae4.js",
+   "type": "text/javascript",
+   "resourceType": "script",
+   "size": 87553,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ],
+   "library": {
+    "name": "jquery",
+    "version": "3.7.1"
+   },
+   "role": "library"
+  },
+  {
+   "url": "https://psianapaulacarvalho.online/wp-includes/js/jquery/ui/core.min.js?ver=1.14.2",
+   "file": "site/psianapaulacarvalho.online/wp-includes/js/jquery/ui/core.min__qf16cc6b0.js",
+   "type": "text/javascript",
+   "resourceType": "script",
+   "size": 18674,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://fonts.googleapis.com/css?family=Montserrat:100,100italic,200,200italic,300,300italic,400,400italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic&display=swap",
+   "file": "site/fonts.googleapis.com/css__q0a920d3f.css",
+   "type": "text/css",
+   "resourceType": "stylesheet",
+   "size": 34587,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "desktop",
+    "mobile"
+   ],
+   "role": "third-party"
+  },
+  {
+   "url": "https://fonts.googleapis.com/css?family=Roboto:100,100italic,200,200italic,300,300italic,400,400italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic&display=swap",
+   "file": "site/fonts.googleapis.com/css__q0bbec2ac.css",
+   "type": "text/css",
+   "resourceType": "stylesheet",
+   "size": 101313,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "desktop",
+    "mobile"
+   ],
+   "role": "third-party"
+  },
+  {
+   "url": "https://fonts.googleapis.com/css?family=Roboto+Slab:100,100italic,200,200italic,300,300italic,400,400italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic&display=swap",
+   "file": "site/fonts.googleapis.com/css__q766b4b10.css",
+   "type": "text/css",
+   "resourceType": "stylesheet",
+   "size": 22680,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "desktop",
+    "mobile"
+   ],
+   "role": "third-party"
+  },
+  {
+   "url": "https://fonts.googleapis.com/css?family=Outfit:100,100italic,200,200italic,300,300italic,400,400italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic&display=swap",
+   "file": "site/fonts.googleapis.com/css__q9def964a.css",
+   "type": "text/css",
+   "resourceType": "stylesheet",
+   "size": 7578,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "desktop",
+    "mobile"
+   ],
+   "role": "third-party"
+  },
+  {
+   "url": "https://fonts.gstatic.com/s/montserrat/v31/JTUSjIg1_i6t8kCHKm459WlhyyTh89Y.woff2",
+   "file": "site/fonts.gstatic.com/s/montserrat/v31/JTUSjIg1_i6t8kCHKm459WlhyyTh89Y.woff2",
+   "type": "font/woff2",
+   "resourceType": "font",
+   "size": 35508,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "desktop",
+    "mobile"
+   ]
+  },
+  {
+   "url": "https://fonts.gstatic.com/s/outfit/v15/QGYvz_MVcBeNP4NJtEtqUYLknw.woff2",
+   "file": "site/fonts.gstatic.com/s/outfit/v15/QGYvz_MVcBeNP4NJtEtqUYLknw.woff2",
+   "type": "font/woff2",
+   "resourceType": "font",
+   "size": 32228,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "desktop",
+    "mobile"
+   ]
+  },
+  {
+   "url": "https://fonts.gstatic.com/s/roboto/v51/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3yUBHMdazQ.woff2",
+   "file": "site/fonts.gstatic.com/s/roboto/v51/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3yUBHMdazQ.woff2",
+   "type": "font/woff2",
+   "resourceType": "font",
+   "size": 37520,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "desktop",
+    "mobile"
+   ]
+  }
+ ]
+}
