@@ -1,18 +1,11 @@
-# Como rodar
+# Como abrir o site
 
-Abrir o `index.html` direto mostra o site parado, sem animações. Para ver o site vivo, rode um comando no terminal, **dentro desta pasta**:
+Abra o arquivo `index.html` no navegador. A página principal foi adaptada para funcionar sem instalar Python. Mantenha a pasta `site` junto do arquivo `index.html`, pois ela contém as imagens, fontes, estilos e o código da página.
 
-| Sistema | Comando |
-|---|---|
-| Mac / Linux | `python3 serve.py --open` |
-| Windows | `py serve.py --open` (ou dê duplo clique em `abrir.bat`) |
+Os botões de WhatsApp, o mapa e os links dos artigos abrem serviços ou páginas externas e precisam de internet. Os artigos não fazem parte desta cópia: seus links apontam para o site original. A disponibilidade desses destinos não foi verificada.
 
-O navegador abre sozinho. Deixe o terminal aberto enquanto navega; para encerrar, `Ctrl+C`.
+Para publicar a página, os arquivos precisam ser enviados a uma hospedagem de sites estáticos, preservando a estrutura das pastas. A publicação exige uma hospedagem configurada e ainda não foi realizada.
 
-**Abrir o terminal nesta pasta**
+Os arquivos `serve.py`, `abrir.bat` e `site/_wd3` pertencem ao sistema anterior de reprodução da captura. Eles não são necessários para abrir a página adaptada e podem apresentar comportamento diferente.
 
-- **Mac:** abra o Terminal, digite `cd ` (com espaço), arraste esta pasta para a janela e aperte Enter.
-- **Windows:** clique na barra de endereço do Explorador de Arquivos nesta pasta, digite `cmd` e aperte Enter.
-- **Linux:** botão direito dentro da pasta → Abrir no terminal.
-
-Precisa do Python 3.8 ou mais novo: Mac e Linux já vêm com ele (se o Mac pedir para instalar as ferramentas de desenvolvedor, aceite); no Windows, instale pelo python.org.
+Uma imagem estava ausente na captura e seu elemento foi retirado da página. Para restaurá-la é necessário obter o arquivo original.

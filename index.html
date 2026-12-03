@@ -3,69 +3,7 @@
 <!-- Website Downloader 3.0: este arquivo é o retrato estático do site (DOM renderizado). Aberto via servidor
      local (serve.py, ver Como rodar.md), o bootstrap abaixo carrega o site vivo; via file://, mostra este retrato. -->
 <meta name="referrer" content="no-referrer">
-<script data-wd3>window.__WD3__ = {"entryUrl": "https://psianapaulacarvalho.online/", "replayHost": "psianapaulacarvalho.online.localhost", "entryPath": "/", "captureId": "psianapaulacarvalho.online-0ae0afc7", "capturedAt": "2026-12-03T02:08:58+00:00", "snapshot": true, "fileFonts": "site/_runtime/file-fonts.css"};</script>
-<script data-wd3>/* Website Downloader 3.0 — bootstrap do index.html.
- * file://  → fica no retrato estático (e carrega as fontes embutidas, que o Chrome bloqueia em file://).
- * http(s)  → para de carregar o retrato, registra o Service Worker de replay e abre o site vivo.
- */
-(function () {
-  var cfg = window.__WD3__ || {};
-  var root = document.documentElement;
-  if (location.protocol === 'file:') {
-    root.setAttribute('data-wd3', 'file');
-    if (cfg.fileFonts) {
-      var link = document.createElement('link');
-      link.rel = 'stylesheet';
-      link.href = cfg.fileFonts;
-      (document.head || root).appendChild(link);
-    }
-    return;
-  }
-  root.setAttribute('data-wd3', 'loading');
-  if (cfg.snapshot) {
-    try { window.stop(); } catch (e) { /* o retrato não precisa carregar: o site vivo vem do SW */ }
-  }
-
-  function fail(msg) {
-    root.setAttribute('data-wd3', 'error');
-    var el = document.getElementById('wd3-error');
-    if (!el) {
-      var body = document.body || root.appendChild(document.createElement('body'));
-      body.innerHTML = '<p style="font:15px system-ui,sans-serif;padding:24px;color:#e8e8e8;background:#050505;margin:0">' +
-        'Não foi possível iniciar o replay: <span id="wd3-error"></span></p>';
-      el = document.getElementById('wd3-error');
-    }
-    el.textContent = msg;
-  }
-  if (!('serviceWorker' in navigator)) return fail('este navegador não suporta Service Workers.');
-
-  function go() { location.replace(cfg.entryPath); }
-  function start() {
-    navigator.serviceWorker.register('/site/_wd3/sw.js', { scope: '/' })
-      .then(function () { return navigator.serviceWorker.ready; })
-      .then(function () {
-        if (navigator.serviceWorker.controller) return go();
-        navigator.serviceWorker.addEventListener('controllerchange', go);
-      })
-      .catch(function (err) { fail(String(err && err.message || err)); });
-  }
-  // Aberto em localhost puro: tenta <domínio>.localhost (mesmo servidor), para sites que checam location.hostname.
-  var plain = location.hostname === 'localhost' || location.hostname === '127.0.0.1';
-  if (!plain || !cfg.replayHost || cfg.replayHost === 'localhost') return start();
-  var target = location.protocol + '//' + cfg.replayHost + (location.port ? ':' + location.port : '');
-  var decided = false;
-  function decide(fn) { if (!decided) { decided = true; fn(); } }
-  setTimeout(function () { decide(start); }, 1500);
-  fetch(target + '/site/_wd3/site-index.json', { mode: 'no-cors', cache: 'no-store' })
-    .then(function () { decide(function () { location.replace(target + cfg.entryPath); }); })
-    .catch(function () { decide(start); });
-})();
-</script>
-<style data-wd3>
-  [data-wd3-banner] { display: none; }
-  html[data-wd3="file"] [data-wd3-banner] { display: flex; }
-  html[data-wd3-unlock], html[data-wd3-unlock] body { overflow-y: auto !important; }
-</style>
+<link rel="stylesheet" href="site/_runtime/file-fonts.css">
 
 	<meta charset="UTF-8">
 		<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
@@ -73,7 +11,7 @@
 	<!-- This site is optimized with the Yoast SEO plugin v27.2 - https://yoast.com/product/yoast-seo-wordpress/ -->
 	<title>Ana Paula Carvalho | Psicóloga Clínica – Atendimento Humanizado</title>
 	<meta name="description" content="Psicoterapia com escuta acolhedora para ansiedade, sofrimento emocional e autoconhecimento. Atendimento presencial e online.">
-	<link rel="canonical" href="site/psianapaulacarvalho.online/index.html">
+	<link rel="canonical" href="https://psianapaulacarvalho.online/">
 	<meta property="og:locale" content="pt_BR">
 	<meta property="og:type" content="website">
 	<meta property="og:title" content="Ana Paula Carvalho | Psicóloga Clínica – Atendimento Humanizado">
@@ -86,7 +24,7 @@
 	<meta property="og:image:height" content="707">
 	<meta property="og:image:type" content="image/png">
 	<meta name="twitter:card" content="summary_large_image">
-	
+
 	<!-- / Yoast SEO plugin. -->
 
 
@@ -190,20 +128,20 @@
 				<div class="elementor-element elementor-element-1bf25a3 elementor-widget__width-initial elementor-widget elementor-widget-text-editor" data-id="1bf25a3" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
 									<p>Sentir-se perdida (o) em algum momento da vida, é absolutamente humano! Mas olhar para si e reconhecer a necessidade de se reorganizar diante do caos que é sentir e pensar, é extraordinário!</p>								</div>
 				<div class="elementor-element elementor-element-f4cda10 elementor-widget elementor-widget-image" data-id="f4cda10" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
-																<a href="https://wa.me/559187126315?text=Ol%C3%A1!%20Vim%20do%20site%20e%20gostaria%20de%20agendar%20uma%20sess%C3%A3o%20e%20tirar%20umas%20d%C3%BAvidas%20com%20a%20Psic%C3%B3loga%20Ana%20Paula.">
-							<img decoding="async" width="360" height="85" src="site/psianapaulacarvalho.online/wp-content/uploads/2026/01/botao-1.png" class="elementor-animation-grow attachment-full size-full wp-image-50" alt="" srcset="site/psianapaulacarvalho.online/wp-content/uploads/2026/01/botao-1.png 360w, https://psianapaulacarvalho.online/wp-content/uploads/2026/01/botao-1-300x71.png 300w" sizes="(max-width: 360px) 100vw, 360px">								</a>
+																<a href="https://wa.me/559187126315?text=Ol%C3%A1!%20Vim%20do%20site%20e%20gostaria%20de%20agendar%20uma%20sess%C3%A3o%20e%20tirar%20umas%20d%C3%BAvidas%20com%20a%20Psic%C3%B3loga%20Ana%20Paula." aria-label="Agendar uma sessão pelo WhatsApp">
+							<img decoding="async" width="360" height="85" src="site/psianapaulacarvalho.online/wp-content/uploads/2026/01/botao-1.png" class="elementor-animation-grow attachment-full size-full wp-image-50" alt="" sizes="(max-width: 360px) 100vw, 360px">								</a>
 															</div>
 				</div>
 		<div class="elementor-element elementor-element-0ed4d92 e-con-full e-flex e-con e-child" data-id="0ed4d92" data-element_type="container" data-e-type="container">
 				<div class="elementor-element elementor-element-050b63f elementor-widget elementor-widget-image" data-id="050b63f" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
-															<img fetchpriority="high" decoding="async" width="725" height="849" src="site/psianapaulacarvalho.online/wp-content/uploads/2026/01/foto-topo-1.png" class="attachment-full size-full wp-image-57" alt="" srcset="site/psianapaulacarvalho.online/wp-content/uploads/2026/01/foto-topo-1.png 725w, https://psianapaulacarvalho.online/wp-content/uploads/2026/01/foto-topo-1-256x300.png 256w" sizes="(max-width: 725px) 100vw, 725px">															</div>
+															<img fetchpriority="high" decoding="async" width="725" height="849" src="site/psianapaulacarvalho.online/wp-content/uploads/2026/01/foto-topo-1.png" class="attachment-full size-full wp-image-57" alt="" sizes="(max-width: 725px) 100vw, 725px">															</div>
 				</div>
 				</div>
 		<div class="elementor-element elementor-element-0b5a3df e-flex e-con-boxed e-con e-parent e-lazyloaded" data-id="0b5a3df" data-element_type="container" data-e-type="container" id="terapia" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
 					<div class="e-con-inner">
 		<div class="elementor-element elementor-element-0a188be e-con-full elementor-hidden-mobile e-flex e-con e-child" data-id="0a188be" data-element_type="container" data-e-type="container">
 				<div class="elementor-element elementor-element-dd4427b elementor-widget elementor-widget-image" data-id="dd4427b" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
-															<img loading="lazy" decoding="async" width="883" height="860" src="site/psianapaulacarvalho.online/wp-content/uploads/2026/01/img-sintomas-com-icones.png" class="attachment-large size-large wp-image-59" alt="" srcset="site/psianapaulacarvalho.online/wp-content/uploads/2026/01/img-sintomas-com-icones.png 883w, https://psianapaulacarvalho.online/wp-content/uploads/2026/01/img-sintomas-com-icones-300x292.png 300w, https://psianapaulacarvalho.online/wp-content/uploads/2026/01/img-sintomas-com-icones-768x748.png 768w" sizes="(max-width: 883px) 100vw, 883px">															</div>
+															<img loading="lazy" decoding="async" width="883" height="860" src="site/psianapaulacarvalho.online/wp-content/uploads/2026/01/img-sintomas-com-icones.png" class="attachment-large size-large wp-image-59" alt="" sizes="(max-width: 883px) 100vw, 883px">															</div>
 				</div>
 		<div class="elementor-element elementor-element-9b868a9 e-con-full elementor-hidden-widescreen elementor-hidden-desktop elementor-hidden-laptop elementor-hidden-tablet e-flex e-con e-child" data-id="9b868a9" data-element_type="container" data-e-type="container">
 				<div class="elementor-element elementor-element-36a59ae elementor-widget-mobile__width-inherit elementor-widget elementor-widget-image" data-id="36a59ae" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
@@ -231,7 +169,7 @@
 				<div class="elementor-element elementor-element-d698cea elementor-widget elementor-widget-heading" data-id="d698cea" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
 					<h2 class="elementor-heading-title elementor-size-default">Ausência de estratégias para mudanças, apatia</h2>				</div>
 				<div class="elementor-element elementor-element-4922ec5 elementor-widget elementor-widget-image" data-id="4922ec5" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
-															<img loading="lazy" decoding="async" width="603" height="500" src="site/psianapaulacarvalho.online/wp-content/uploads/2026/01/Ana-paula.png" class="attachment-large size-large wp-image-83" alt="" srcset="site/psianapaulacarvalho.online/wp-content/uploads/2026/01/Ana-paula.png 603w, https://psianapaulacarvalho.online/wp-content/uploads/2026/01/Ana-paula-300x249.png 300w" sizes="(max-width: 603px) 100vw, 603px">															</div>
+															<img loading="lazy" decoding="async" width="603" height="500" src="site/psianapaulacarvalho.online/wp-content/uploads/2026/01/Ana-paula.png" class="attachment-large size-large wp-image-83" alt="" sizes="(max-width: 603px) 100vw, 603px">															</div>
 				</div>
 		<div class="elementor-element elementor-element-1224d65 e-con-full e-flex e-con e-child" data-id="1224d65" data-element_type="container" data-e-type="container">
 				<div class="elementor-element elementor-element-bb53cfc elementor-widget__width-initial elementor-widget elementor-widget-heading" data-id="bb53cfc" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
@@ -239,8 +177,8 @@
 				<div class="elementor-element elementor-element-86e2be5 elementor-widget__width-initial elementor-widget elementor-widget-text-editor" data-id="86e2be5" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
 									<p>Esses sinais mentais, físicos e emocionais podem impactar várias áreas da sua vida e relacionamentos diários. Quando enfrentamos desafios que não conseguimos resolver sozinhos, buscar apoio na psicoterapia é essencial para restaurar o equilíbrio e o bem-estar.</p><p>Um psicólogo oferece um ambiente seguro para discutir suas preocupações, ajudando a identificar e trabalhar questões mais profundas e trazendo novas perspectivas transformadoras. A terapia promove autoconhecimento, resiliência e bem-estar, capacitando você a desenvolver habilidades para uma vida mais equilibrada e saudável.</p><p>Não hesite em procurar ajuda para transformar sua vida. <strong>Tudo o que você precisa para começar já está dentro de você.</strong></p>								</div>
 				<div class="elementor-element elementor-element-33ce4a1 elementor-widget elementor-widget-image" data-id="33ce4a1" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
-																<a href="https://wa.me/559187126315?text=Ol%C3%A1!%20Vim%20do%20site%20e%20gostaria%20de%20agendar%20uma%20sess%C3%A3o%20e%20tirar%20umas%20d%C3%BAvidas%20com%20a%20Psic%C3%B3loga%20Ana%20Paula.">
-							<img loading="lazy" decoding="async" width="330" height="79" src="site/psianapaulacarvalho.online/wp-content/uploads/2026/01/botao-2.png" class="attachment-large size-large wp-image-51" alt="" srcset="site/psianapaulacarvalho.online/wp-content/uploads/2026/01/botao-2.png 330w, https://psianapaulacarvalho.online/wp-content/uploads/2026/01/botao-2-300x72.png 300w" sizes="(max-width: 330px) 100vw, 330px">								</a>
+																<a href="https://wa.me/559187126315?text=Ol%C3%A1!%20Vim%20do%20site%20e%20gostaria%20de%20agendar%20uma%20sess%C3%A3o%20e%20tirar%20umas%20d%C3%BAvidas%20com%20a%20Psic%C3%B3loga%20Ana%20Paula." aria-label="Agendar uma sessão pelo WhatsApp">
+							<img loading="lazy" decoding="async" width="330" height="79" src="site/psianapaulacarvalho.online/wp-content/uploads/2026/01/botao-2.png" class="attachment-large size-large wp-image-51" alt="" sizes="(max-width: 330px) 100vw, 330px">								</a>
 															</div>
 				</div>
 					</div>
@@ -265,12 +203,11 @@
 				</div>
 		<div class="elementor-element elementor-element-074d28e e-con-full e-flex e-con e-child" data-id="074d28e" data-element_type="container" data-e-type="container">
 				<div class="elementor-element elementor-element-48b0e3d elementor-widget__width-inherit elementor-widget elementor-widget-image" data-id="48b0e3d" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
-																<a href="https://wa.me/559187126315?text=Ol%C3%A1!%20Vim%20do%20site%20e%20gostaria%20de%20agendar%20uma%20sess%C3%A3o%20e%20tirar%20umas%20d%C3%BAvidas%20com%20a%20Psic%C3%B3loga%20Ana%20Paula.">
-							<img loading="lazy" decoding="async" width="330" height="79" src="site/psianapaulacarvalho.online/wp-content/uploads/2026/01/botao-2.png" class="elementor-animation-grow attachment-full size-full wp-image-51" alt="" srcset="site/psianapaulacarvalho.online/wp-content/uploads/2026/01/botao-2.png 330w, https://psianapaulacarvalho.online/wp-content/uploads/2026/01/botao-2-300x72.png 300w" sizes="(max-width: 330px) 100vw, 330px">								</a>
+																<a href="https://wa.me/559187126315?text=Ol%C3%A1!%20Vim%20do%20site%20e%20gostaria%20de%20agendar%20uma%20sess%C3%A3o%20e%20tirar%20umas%20d%C3%BAvidas%20com%20a%20Psic%C3%B3loga%20Ana%20Paula." aria-label="Agendar uma sessão pelo WhatsApp">
+							<img loading="lazy" decoding="async" width="330" height="79" src="site/psianapaulacarvalho.online/wp-content/uploads/2026/01/botao-2.png" class="elementor-animation-grow attachment-full size-full wp-image-51" alt="" sizes="(max-width: 330px) 100vw, 330px">								</a>
 															</div>
 				<div class="elementor-element elementor-element-d4b9d33 elementor-widget__width-inherit elementor-absolute elementor-hidden-mobile elementor-widget elementor-widget-image" data-id="d4b9d33" data-element_type="widget" data-e-type="widget" data-settings="{&quot;_position&quot;:&quot;absolute&quot;}" data-widget_type="image.default">
-																<a href="#">
-							<img decoding="async" src="site/psianapaulacarvalho.online/wp-content/uploads/2026/01/Camada-23-copiar-3.png" title="" alt="" class="elementor-animation-grow" loading="lazy">								</a>
+
 															</div>
 				</div>
 					</div>
@@ -371,7 +308,7 @@
 					<div class="e-con-inner">
 		<div class="elementor-element elementor-element-5667c34 e-con-full e-flex e-con e-child" data-id="5667c34" data-element_type="container" data-e-type="container">
 				<div class="elementor-element elementor-element-2fbc407 elementor-widget elementor-widget-image" data-id="2fbc407" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
-															<img loading="lazy" decoding="async" width="707" height="707" src="site/psianapaulacarvalho.online/wp-content/uploads/2026/01/foto-sobre-mim.png" class="attachment-large size-large wp-image-56" alt="" srcset="site/psianapaulacarvalho.online/wp-content/uploads/2026/01/foto-sobre-mim.png 707w, https://psianapaulacarvalho.online/wp-content/uploads/2026/01/foto-sobre-mim-300x300.png 300w, https://psianapaulacarvalho.online/wp-content/uploads/2026/01/foto-sobre-mim-150x150.png 150w" sizes="(max-width: 707px) 100vw, 707px">															</div>
+															<img loading="lazy" decoding="async" width="707" height="707" src="site/psianapaulacarvalho.online/wp-content/uploads/2026/01/foto-sobre-mim.png" class="attachment-large size-large wp-image-56" alt="" sizes="(max-width: 707px) 100vw, 707px">															</div>
 				</div>
 		<div class="elementor-element elementor-element-fedfc70 e-con-full e-flex e-con e-child" data-id="fedfc70" data-element_type="container" data-e-type="container">
 				<div class="elementor-element elementor-element-2770c3e elementor-widget elementor-widget-heading" data-id="2770c3e" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
@@ -379,8 +316,8 @@
 				<div class="elementor-element elementor-element-105aeb9 elementor-widget__width-initial elementor-widget elementor-widget-text-editor" data-id="105aeb9" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
 									<p>Olá, sou a Ana Paula Carvalho, psicóloga formada pela Universidade Federal do Delta do Parnaíba (UFDPAR) no Piauí, atuo na área Clínica Esquizoanalítica acompanhando e facilitando processos terapêuticos através da psicoterapia individual e grupal. Também atuo na área Hospitalar acolhendo, avaliando, orientando e acompanhando pessoas no processo de hospitalização.</p><p>Acredito numa clínica ética e comprometida com as transformações do tecido subjetivo. Assim como, em um processo terapêutico que considera os marcadores sociais que atravessam a experiência do indivíduo de ser e estar no mundo, respeitando os objetivos, o tempo psíquico e os recursos internos que cada um dispõe.</p><p>Estou esperando você para criarmos um novo caminho! Vamos juntos!!</p>								</div>
 				<div class="elementor-element elementor-element-7fd5ba9 elementor-widget elementor-widget-image" data-id="7fd5ba9" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
-																<a href="https://wa.me/559187126315?text=Ol%C3%A1!%20Vim%20do%20site%20e%20gostaria%20de%20agendar%20uma%20sess%C3%A3o%20e%20tirar%20umas%20d%C3%BAvidas%20com%20a%20Psic%C3%B3loga%20Ana%20Paula.">
-							<img loading="lazy" decoding="async" width="361" height="85" src="site/psianapaulacarvalho.online/wp-content/uploads/2026/01/botao-3.png" class="attachment-large size-large wp-image-52" alt="" srcset="site/psianapaulacarvalho.online/wp-content/uploads/2026/01/botao-3.png 361w, https://psianapaulacarvalho.online/wp-content/uploads/2026/01/botao-3-300x71.png 300w" sizes="(max-width: 361px) 100vw, 361px">								</a>
+																<a href="https://wa.me/559187126315?text=Ol%C3%A1!%20Vim%20do%20site%20e%20gostaria%20de%20agendar%20uma%20sess%C3%A3o%20e%20tirar%20umas%20d%C3%BAvidas%20com%20a%20Psic%C3%B3loga%20Ana%20Paula." aria-label="Agendar uma sessão pelo WhatsApp">
+							<img loading="lazy" decoding="async" width="361" height="85" src="site/psianapaulacarvalho.online/wp-content/uploads/2026/01/botao-3.png" class="attachment-large size-large wp-image-52" alt="" sizes="(max-width: 361px) 100vw, 361px">								</a>
 															</div>
 				</div>
 					</div>
@@ -407,7 +344,7 @@
 							<div class="elementor-posts-container elementor-posts elementor-posts--skin-classic elementor-grid elementor-has-item-ratio" role="list">
 				<article class="elementor-post elementor-grid-item post-178 post type-post status-publish format-standard has-post-thumbnail hentry category-todos" role="listitem">
 				<a class="elementor-post__thumbnail__link" href="https://psianapaulacarvalho.online/2026/01/15/ansiedade-e-depressao-como-tratar/" tabindex="-1">
-			<div class="elementor-post__thumbnail"><img loading="lazy" decoding="async" width="299" height="448" src="site/psianapaulacarvalho.online/wp-content/uploads/2026/01/Blog-03.jpeg" class="attachment-full size-full wp-image-181" alt="" srcset="site/psianapaulacarvalho.online/wp-content/uploads/2026/01/Blog-03.jpeg 299w, https://psianapaulacarvalho.online/wp-content/uploads/2026/01/Blog-03-200x300.jpeg 200w" sizes="(max-width: 299px) 100vw, 299px"></div>
+			<div class="elementor-post__thumbnail"><img loading="lazy" decoding="async" width="299" height="448" src="site/psianapaulacarvalho.online/wp-content/uploads/2026/01/Blog-03.jpeg" class="attachment-full size-full wp-image-181" alt="" sizes="(max-width: 299px) 100vw, 299px"></div>
 		</a>
 				<div class="elementor-post__text">
 				<h3 class="elementor-post__title">
@@ -415,7 +352,7 @@
 				Ansiedade e Depressão como tratar?			</a>
 		</h3>
 					<div class="elementor-post__read-more-wrapper">
-		
+
 		<a class="elementor-post__read-more" href="https://psianapaulacarvalho.online/2026/01/15/ansiedade-e-depressao-como-tratar/" aria-label="Read more about Ansiedade e Depressão como tratar?" tabindex="-1">
 			leia mais		</a>
 
@@ -424,7 +361,7 @@
 				</article>
 				<article class="elementor-post elementor-grid-item post-183 post type-post status-publish format-standard has-post-thumbnail hentry category-todos" role="listitem">
 				<a class="elementor-post__thumbnail__link" href="https://psianapaulacarvalho.online/2026/01/15/dificuldade-com-relaciomentos/" tabindex="-1">
-			<div class="elementor-post__thumbnail"><img loading="lazy" decoding="async" width="298" height="448" src="site/psianapaulacarvalho.online/wp-content/uploads/2026/01/Blog-02.jpeg" class="attachment-full size-full wp-image-180" alt="" srcset="site/psianapaulacarvalho.online/wp-content/uploads/2026/01/Blog-02.jpeg 298w, https://psianapaulacarvalho.online/wp-content/uploads/2026/01/Blog-02-200x300.jpeg 200w" sizes="(max-width: 298px) 100vw, 298px"></div>
+			<div class="elementor-post__thumbnail"><img loading="lazy" decoding="async" width="298" height="448" src="site/psianapaulacarvalho.online/wp-content/uploads/2026/01/Blog-02.jpeg" class="attachment-full size-full wp-image-180" alt="" sizes="(max-width: 298px) 100vw, 298px"></div>
 		</a>
 				<div class="elementor-post__text">
 				<h3 class="elementor-post__title">
@@ -432,7 +369,7 @@
 				Dificuldade com relaciomentos?			</a>
 		</h3>
 					<div class="elementor-post__read-more-wrapper">
-		
+
 		<a class="elementor-post__read-more" href="https://psianapaulacarvalho.online/2026/01/15/dificuldade-com-relaciomentos/" aria-label="Read more about Dificuldade com relaciomentos?" tabindex="-1">
 			leia mais		</a>
 
@@ -441,7 +378,7 @@
 				</article>
 				<article class="elementor-post elementor-grid-item post-185 post type-post status-publish format-standard has-post-thumbnail hentry category-todos" role="listitem">
 				<a class="elementor-post__thumbnail__link" href="https://psianapaulacarvalho.online/2026/01/15/se-sente-cansado-mentalmente/" tabindex="-1">
-			<div class="elementor-post__thumbnail"><img loading="lazy" decoding="async" width="298" height="448" src="site/psianapaulacarvalho.online/wp-content/uploads/2026/01/Blog-01.jpeg" class="attachment-full size-full wp-image-179" alt="" srcset="site/psianapaulacarvalho.online/wp-content/uploads/2026/01/Blog-01.jpeg 298w, https://psianapaulacarvalho.online/wp-content/uploads/2026/01/Blog-01-200x300.jpeg 200w" sizes="(max-width: 298px) 100vw, 298px"></div>
+			<div class="elementor-post__thumbnail"><img loading="lazy" decoding="async" width="298" height="448" src="site/psianapaulacarvalho.online/wp-content/uploads/2026/01/Blog-01.jpeg" class="attachment-full size-full wp-image-179" alt="" sizes="(max-width: 298px) 100vw, 298px"></div>
 		</a>
 				<div class="elementor-post__text">
 				<h3 class="elementor-post__title">
@@ -449,7 +386,7 @@
 				Se sente cansado mentalmente?			</a>
 		</h3>
 					<div class="elementor-post__read-more-wrapper">
-		
+
 		<a class="elementor-post__read-more" href="https://psianapaulacarvalho.online/2026/01/15/se-sente-cansado-mentalmente/" aria-label="Read more about Se sente cansado mentalmente?" tabindex="-1">
 			leia mais		</a>
 
@@ -457,7 +394,7 @@
 				</div>
 				</article>
 				</div>
-		
+
 						</div>
 				</div>
 				</div>
@@ -468,8 +405,8 @@
 				<div class="elementor-element elementor-element-71b960a elementor-widget__width-initial elementor-widget elementor-widget-heading" data-id="71b960a" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
 					<h2 class="elementor-heading-title elementor-size-default">Pode ser diante da crise e do caos que podemos nos reorganizar e encontrar a nossa potência de vida, só precisamos nos autorizar!</h2>				</div>
 				<div class="elementor-element elementor-element-43a3873 elementor-widget elementor-widget-image" data-id="43a3873" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
-																<a href="https://wa.me/559187126315?text=Ol%C3%A1!%20Vim%20do%20site%20e%20gostaria%20de%20agendar%20uma%20sess%C3%A3o%20e%20tirar%20umas%20d%C3%BAvidas%20com%20a%20Psic%C3%B3loga%20Ana%20Paula.">
-							<img loading="lazy" decoding="async" width="360" height="85" src="site/psianapaulacarvalho.online/wp-content/uploads/2026/01/Group-1.png" class="attachment-full size-full wp-image-42" alt="" srcset="site/psianapaulacarvalho.online/wp-content/uploads/2026/01/Group-1.png 360w, https://psianapaulacarvalho.online/wp-content/uploads/2026/01/Group-1-300x71.png 300w" sizes="(max-width: 360px) 100vw, 360px">								</a>
+																<a href="https://wa.me/559187126315?text=Ol%C3%A1!%20Vim%20do%20site%20e%20gostaria%20de%20agendar%20uma%20sess%C3%A3o%20e%20tirar%20umas%20d%C3%BAvidas%20com%20a%20Psic%C3%B3loga%20Ana%20Paula." aria-label="Agendar uma sessão pelo WhatsApp">
+							<img loading="lazy" decoding="async" width="360" height="85" src="site/psianapaulacarvalho.online/wp-content/uploads/2026/01/Group-1.png" class="attachment-full size-full wp-image-42" alt="" sizes="(max-width: 360px) 100vw, 360px">								</a>
 															</div>
 					</div>
 				</div>
@@ -481,7 +418,7 @@
 					<h2 class="elementor-heading-title elementor-size-default"><a href="https://share.google/bCGhRZuIdFsGTCyRl">Espaço Evolução – Travessa We 17, 401 Coqueiro, Ananindeua-PA, 670130-450</a></h2>				</div>
 				<div class="elementor-element elementor-element-1e5396f elementor-widget elementor-widget-image" data-id="1e5396f" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
 																<a href="https://share.google/bCGhRZuIdFsGTCyRl">
-							<img loading="lazy" decoding="async" width="834" height="447" src="site/psianapaulacarvalho.online/wp-content/uploads/2026/01/mapa.png" class="attachment-full size-full wp-image-64" alt="" srcset="site/psianapaulacarvalho.online/wp-content/uploads/2026/01/mapa.png 834w, https://psianapaulacarvalho.online/wp-content/uploads/2026/01/mapa-300x161.png 300w, https://psianapaulacarvalho.online/wp-content/uploads/2026/01/mapa-768x412.png 768w" sizes="(max-width: 834px) 100vw, 834px">								</a>
+							<img loading="lazy" decoding="async" width="834" height="447" src="site/psianapaulacarvalho.online/wp-content/uploads/2026/01/mapa.png" class="attachment-full size-full wp-image-64" alt="" sizes="(max-width: 834px) 100vw, 834px">								</a>
 															</div>
 				<div class="elementor-element elementor-element-2320cfc elementor-widget elementor-widget-heading" data-id="2320cfc" data-element_type="widget" data-e-type="widget" id="faq" data-widget_type="heading.default">
 					<h2 class="elementor-heading-title elementor-size-default">Perguntas Frequentes</h2>				</div>
@@ -555,7 +492,7 @@
 							<i aria-hidden="true" class="fas fa-times"></i>							<span class="premium-toggle-close"></span>
 						</div>
 												<div class="premium-mobile-menu-container">
-															<ul id="menu-menu-principal-2" class="premium-mobile-menu premium-main-mobile-menu premium-main-nav-menu"><li class="menu-item menu-item-type-custom menu-item-object-custom premium-nav-menu-item premium-item-anchor"><a href="#terapia" class="menu-link premium-menu-link premium-menu-link-parent premium-lq__none">Por que terapia?</a></li>
+															<ul id="menu-menu-principal-2-mobile" class="premium-mobile-menu premium-main-mobile-menu premium-main-nav-menu"><li class="menu-item menu-item-type-custom menu-item-object-custom premium-nav-menu-item premium-item-anchor"><a href="#terapia" class="menu-link premium-menu-link premium-menu-link-parent premium-lq__none">Por que terapia?</a></li>
 <li class="menu-item menu-item-type-custom menu-item-object-custom premium-nav-menu-item premium-item-anchor"><a href="#comopossoajudar" class="menu-link premium-menu-link premium-menu-link-parent premium-lq__none">Como posso ajudar</a></li>
 <li class="menu-item menu-item-type-custom menu-item-object-custom premium-nav-menu-item premium-item-anchor"><a href="#sobremim" class="menu-link premium-menu-link premium-menu-link-parent premium-lq__none">Sobre mim</a></li>
 <li class="menu-item menu-item-type-custom menu-item-object-custom premium-nav-menu-item premium-item-anchor"><a href="#faq" class="menu-link premium-menu-link premium-menu-link-parent premium-lq__none">FAQ</a></li>
@@ -578,13 +515,13 @@
 					</div>
 				</div>
 				</div>
-		
+
 
 <div class="joinchat joinchat--right joinchat--btn joinchat--show joinchat--tooltip" data-settings="{&quot;telephone&quot;:&quot;559187126315&quot;,&quot;mobile_only&quot;:false,&quot;button_delay&quot;:3,&quot;whatsapp_web&quot;:false,&quot;qr&quot;:false,&quot;message_views&quot;:2,&quot;message_delay&quot;:-10,&quot;message_badge&quot;:false,&quot;message_send&quot;:&quot;Olá! Vim do site e gostaria de agendar uma sessão e tirar umas dúvidas com a Psicóloga Ana Paula.&quot;,&quot;message_hash&quot;:&quot;&quot;}" aria-hidden="false" style="transform: scale3d(1, 1, 1);">
 	<div class="joinchat__button" role="button" tabindex="0" aria-label="Contato do WhatsApp">
 							</div>
 			</div>
-			
+
 			<link rel="stylesheet" id="joinchat-css" href="site/psianapaulacarvalho.online/wp-content/plugins/creame-whatsapp-me/public/css/joinchat-btn.min__qea17e404.css" media="all">
 
 
@@ -609,18 +546,14 @@
 
 
 <svg style="display: none;" class="e-font-icon-svg-symbols"></svg>
-			
-			
-
-	
 
 
 
 
 
-<div data-wd3-banner style="position:fixed;z-index:2147483647;left:16px;bottom:16px;max-width:min(560px,calc(100vw - 32px));align-items:center;gap:12px;padding:12px 14px;border-radius:12px;background:rgba(5,5,5,.92);color:#e8e8e8;border:1px solid #1d1d1d;box-shadow:0 8px 30px rgba(0,0,0,.35);font:13px/1.45 ui-sans-serif,system-ui,-apple-system,'Segoe UI',sans-serif;backdrop-filter:blur(8px)">
-  <span style="width:8px;height:8px;border-radius:50%;background:#00ffa3;flex:none"></span>
-  <span>Versão estática, sem animações. Para ver o site vivo, rode no terminal, nesta pasta: <b style="color:#00ffa3">python3 serve.py --open</b> (Windows: <b style="color:#00ffa3">py serve.py --open</b>). Passo a passo em <b style="color:#00ffa3">Como rodar.md</b>.</span>
-  <button type="button" onclick="this.parentNode.remove()" aria-label="Fechar" style="flex:none;background:none;border:0;color:#8a8a8a;font-size:18px;cursor:pointer;padding:0 2px">×</button>
-</div>
+
+
+
+
+<script src="site/_runtime/site-local.js" defer></script>
 </body></html>
